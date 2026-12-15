@@ -1,0 +1,13 @@
+import { Link } from 'react-router-dom';
+import StaticContentPage from '../components/layout/StaticContentPage';
+
+export default function Terms(){return <StaticContentPage slug="terms"><p className="kicker">CUSTOMER INFORMATION</p><h1>Terms &amp; conditions</h1>
+  <p>These terms apply to orders placed with POF Collections through this website. Please review the product, selected age range, price, delivery destination and delivery charge shown at checkout before paying.</p>
+  <h2>About POF Collections</h2><p>POF Collections is a registered Nigerian business name, BN 7512301, registered on 21 May 2024. The CAC status report dated 13 December 2026 records the business as active. POF Collections is based in Benin City, Edo State, Nigeria.</p>
+  <h2>Products and prices</h2><p>Prices are shown in Nigerian naira (₦). Product photos, descriptions and age ranges are provided to help you choose. Please check the available age range and product details carefully before you order. If you have a question, contact us through our <Link to="/contact">social pages</Link>.</p>
+  <h2>Orders and payment</h2><p>An order is submitted after you provide the requested contact and delivery details. Online payments are processed securely through Paystack. POF Collections does not receive or store your full card details. An order is treated as paid only after payment is verified by the payment provider. The order confirmation page and reference are for your records.</p>
+  <h2>Delivery</h2><p>Delivery options and charges are presented during checkout for the selected destination. We arrange nationwide delivery within Nigeria and can confirm international delivery options where available. Delivery timing depends on the destination and courier; the estimate shown at checkout applies to that order. Please provide a complete delivery address and reachable phone number.</p>
+  <h2>Incorrect or unsuitable items</h2><p>If an item delivered is different from the item ordered, contact POF Collections with your order reference and details of the issue. Our stated guarantee is a 100% refund for an item received different from the one ordered, subject to this returns policy and confirmation of the order. We will discuss a refund or other resolution with you. This does not limit any rights that apply under Nigerian consumer protection law.</p>
+  <h2>Contact</h2><p>For order questions or complaints, please use the social channels on our <Link to="/contact">Contact page</Link>. We will work with you to resolve the issue.</p>
+  <p><strong>Business name:</strong> POF Collections<br /><strong>CAC BN:</strong> 7512301<br /><strong>Location:</strong> Benin City, Edo State, Nigeria</p>
+</StaticContentPage>}

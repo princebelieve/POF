@@ -1,0 +1,16 @@
+{
+  "name": "POF Collections",
+  "short_name": "POF Collections",
+  "description": "Quality, stylish and affordable kidswear from Benin City, Nigeria.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [{
+    "src": "/pof-collections-logo.jpeg",
+    "sizes": "any",
+    "type": "image/jpeg",
+    "purpose": "any"
+  }]
+}

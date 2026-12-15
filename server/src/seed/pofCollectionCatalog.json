@@ -1,0 +1,742 @@
+[
+  {
+    "id": "pof-style-001",
+    "name": "Two-piece set · 01",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-style-01.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-002",
+    "name": "Two-piece set · 02",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-style-02.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-003",
+    "name": "Two-piece set · 03",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-style-03.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-004",
+    "name": "Two-piece set · 04",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-style-04.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-005",
+    "name": "Two-piece set · 05",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-style-05.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-006",
+    "name": "Two-piece set · 06",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-style-06.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-007",
+    "name": "Two-piece set · 07",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-style-07.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-008",
+    "name": "Two-piece set · 08",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-style-08.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-009",
+    "name": "Two-piece set · 09",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-style-09.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-010",
+    "name": "Two-piece set · 10",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-style-10.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-011",
+    "name": "Two-piece set · 11",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-style-11.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-012",
+    "name": "Two-piece set · 12",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-8-10-years-style-01.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 8–10 years.",
+    "ageRange": "8–10 years"
+  },
+  {
+    "id": "pof-style-013",
+    "name": "Two-piece set · 13",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-01.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-014",
+    "name": "Two-piece set · 14",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-02.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-015",
+    "name": "Two-piece set · 15",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-03.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-016",
+    "name": "Two-piece set · 16",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-04.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-017",
+    "name": "Two-piece set · 17",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-05.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-018",
+    "name": "Two-piece set · 18",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-06.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-019",
+    "name": "Two-piece set · 19",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-07.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-020",
+    "name": "Two-piece set · 20",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-08.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-021",
+    "name": "Two-piece set · 21",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-09.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-022",
+    "name": "Two-piece set · 22",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-10.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-023",
+    "name": "Two-piece set · 23",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-11.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-024",
+    "name": "Two-piece set · 24",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-12.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-025",
+    "name": "Two-piece set · 25",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-13.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-026",
+    "name": "Two-piece set · 26",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-14.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-027",
+    "name": "Two-piece set · 27",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-15.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-028",
+    "name": "Two-piece set · 28",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-16.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-029",
+    "name": "Two-piece set · 29",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-17.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-030",
+    "name": "Two-piece set · 30",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-18.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-031",
+    "name": "Two-piece set · 31",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-19.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-032",
+    "name": "Two-piece set · 32",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-20.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-033",
+    "name": "Two-piece set · 33",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-21.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-034",
+    "name": "Two-piece set · 34",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-22.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-035",
+    "name": "Two-piece set · 35",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-23.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-036",
+    "name": "Two-piece set · 36",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-24.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-037",
+    "name": "Two-piece set · 37",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-25.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-038",
+    "name": "Two-piece set · 38",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-26.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-039",
+    "name": "Two-piece set · 39",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-27.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-040",
+    "name": "Two-piece set · 40",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-28.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-041",
+    "name": "Two-piece set · 41",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-29.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-042",
+    "name": "Two-piece set · 42",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-30.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-043",
+    "name": "Two-piece set · 43",
+    "category": "Two-piece sets",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-two-piece-set-2-10-years-assorted-style-31.jpeg",
+    "description": "Two-piece set from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-044",
+    "name": "Denim set · 01",
+    "category": "Denim sets",
+    "price": 12000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-denim-set-2-8-years-style-01.jpeg",
+    "description": "Denim set from POF Collections, available for ages 2–8 years.",
+    "ageRange": "2–8 years"
+  },
+  {
+    "id": "pof-style-045",
+    "name": "Denim set · 02",
+    "category": "Denim sets",
+    "price": 12000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-denim-set-2-8-years-style-02.jpeg",
+    "description": "Denim set from POF Collections, available for ages 2–8 years.",
+    "ageRange": "2–8 years"
+  },
+  {
+    "id": "pof-style-046",
+    "name": "Denim set · 03",
+    "category": "Denim sets",
+    "price": 12000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-denim-set-2-8-years-style-03.jpeg",
+    "description": "Denim set from POF Collections, available for ages 2–8 years.",
+    "ageRange": "2–8 years"
+  },
+  {
+    "id": "pof-style-047",
+    "name": "Denim set · 04",
+    "category": "Denim sets",
+    "price": 12000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-denim-set-2-8-years-style-04.jpeg",
+    "description": "Denim set from POF Collections, available for ages 2–8 years.",
+    "ageRange": "2–8 years"
+  },
+  {
+    "id": "pof-style-048",
+    "name": "Denim set · 05",
+    "category": "Denim sets",
+    "price": 12000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-denim-set-2-8-years-style-05.jpeg",
+    "description": "Denim set from POF Collections, available for ages 2–8 years.",
+    "ageRange": "2–8 years"
+  },
+  {
+    "id": "pof-style-049",
+    "name": "Denim set · 06",
+    "category": "Denim sets",
+    "price": 12000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-denim-set-2-8-years-style-06.jpeg",
+    "description": "Denim set from POF Collections, available for ages 2–8 years.",
+    "ageRange": "2–8 years"
+  },
+  {
+    "id": "pof-style-050",
+    "name": "Denim set · 07",
+    "category": "Denim sets",
+    "price": 12000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-denim-set-2-8-years-style-07.jpeg",
+    "description": "Denim set from POF Collections, available for ages 2–8 years.",
+    "ageRange": "2–8 years"
+  },
+  {
+    "id": "pof-style-051",
+    "name": "Denim set · 08",
+    "category": "Denim sets",
+    "price": 12000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-denim-set-2-8-years-style-08.jpeg",
+    "description": "Denim set from POF Collections, available for ages 2–8 years.",
+    "ageRange": "2–8 years"
+  },
+  {
+    "id": "pof-style-052",
+    "name": "Denim set · 09",
+    "category": "Denim sets",
+    "price": 12000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-denim-set-2-8-years-style-09.jpeg",
+    "description": "Denim set from POF Collections, available for ages 2–8 years.",
+    "ageRange": "2–8 years"
+  },
+  {
+    "id": "pof-style-053",
+    "name": "Denim set · 10",
+    "category": "Denim sets",
+    "price": 12000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-denim-set-2-8-years-style-10.jpeg",
+    "description": "Denim set from POF Collections, available for ages 2–8 years.",
+    "ageRange": "2–8 years"
+  },
+  {
+    "id": "pof-style-054",
+    "name": "Girls’ top · 01",
+    "category": "Girls’ styles",
+    "price": 13000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/girls-top-2-10-years-style-01.jpeg",
+    "description": "Girls’ top from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-055",
+    "name": "Girls’ top · 02",
+    "category": "Girls’ styles",
+    "price": 13000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/girls-top-2-10-years-style-02.jpeg",
+    "description": "Girls’ top from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-056",
+    "name": "Girls’ top · 03",
+    "category": "Girls’ styles",
+    "price": 13000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/girls-top-2-10-years-style-03.jpeg",
+    "description": "Girls’ top from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-057",
+    "name": "Girls’ top · 04",
+    "category": "Girls’ styles",
+    "price": 13000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/girls-top-2-10-years-style-04.jpeg",
+    "description": "Girls’ top from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-058",
+    "name": "Girls’ top · 05",
+    "category": "Girls’ styles",
+    "price": 13000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/girls-top-2-10-years-style-05.jpeg",
+    "description": "Girls’ top from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-059",
+    "name": "Premium girls’ top · 06",
+    "category": "Girls’ styles",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/premium-girls-top-2-10-years-style-01.jpeg",
+    "description": "Premium girls’ top from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-060",
+    "name": "Premium girls’ top · 07",
+    "category": "Girls’ styles",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/premium-girls-top-2-10-years-style-02.jpeg",
+    "description": "Premium girls’ top from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-061",
+    "name": "Premium girls’ top · 08",
+    "category": "Girls’ styles",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/premium-girls-top-2-10-years-style-03.jpeg",
+    "description": "Premium girls’ top from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-062",
+    "name": "Premium girls’ top · 09",
+    "category": "Girls’ styles",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/premium-girls-top-2-10-years-style-04.jpeg",
+    "description": "Premium girls’ top from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-063",
+    "name": "Premium girls’ top · 10",
+    "category": "Girls’ styles",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/premium-girls-top-2-10-years-style-05.jpeg",
+    "description": "Premium girls’ top from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-064",
+    "name": "Premium girls’ top · 11",
+    "category": "Girls’ styles",
+    "price": 10000,
+    "originalPrice": null,
+    "image": "/assets/pof-products/premium-girls-top-2-10-years-style-06.jpeg",
+    "description": "Premium girls’ top from POF Collections, available for ages 2–10 years.",
+    "ageRange": "2–10 years"
+  },
+  {
+    "id": "pof-style-065",
+    "name": "Kids’ T-shirt · 01",
+    "category": "Everyday tops",
+    "price": 6500,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-t-shirt-1-10-years-style-01.jpeg",
+    "description": "Kids’ T-shirt from POF Collections, available for ages 1–10 years.",
+    "ageRange": "1–10 years"
+  },
+  {
+    "id": "pof-style-066",
+    "name": "Kids’ T-shirt · 02",
+    "category": "Everyday tops",
+    "price": 6500,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-t-shirt-1-10-years-style-02.jpeg",
+    "description": "Kids’ T-shirt from POF Collections, available for ages 1–10 years.",
+    "ageRange": "1–10 years"
+  },
+  {
+    "id": "pof-style-067",
+    "name": "Kids’ T-shirt · 03",
+    "category": "Everyday tops",
+    "price": 6500,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-t-shirt-1-10-years-style-03.jpeg",
+    "description": "Kids’ T-shirt from POF Collections, available for ages 1–10 years.",
+    "ageRange": "1–10 years"
+  },
+  {
+    "id": "pof-style-068",
+    "name": "Kids’ T-shirt · 04",
+    "category": "Everyday tops",
+    "price": 6500,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-t-shirt-1-10-years-style-04.jpeg",
+    "description": "Kids’ T-shirt from POF Collections, available for ages 1–10 years.",
+    "ageRange": "1–10 years"
+  },
+  {
+    "id": "pof-style-069",
+    "name": "Kids’ T-shirt · 05",
+    "category": "Everyday tops",
+    "price": 6500,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-t-shirt-1-10-years-style-05.jpeg",
+    "description": "Kids’ T-shirt from POF Collections, available for ages 1–10 years.",
+    "ageRange": "1–10 years"
+  },
+  {
+    "id": "pof-style-070",
+    "name": "Kids’ T-shirt · 06",
+    "category": "Everyday tops",
+    "price": 6500,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-t-shirt-1-10-years-style-06.jpeg",
+    "description": "Kids’ T-shirt from POF Collections, available for ages 1–10 years.",
+    "ageRange": "1–10 years"
+  },
+  {
+    "id": "pof-style-071",
+    "name": "Kids’ T-shirt · 07",
+    "category": "Everyday tops",
+    "price": 6500,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-t-shirt-1-10-years-style-07.jpeg",
+    "description": "Kids’ T-shirt from POF Collections, available for ages 1–10 years.",
+    "ageRange": "1–10 years"
+  },
+  {
+    "id": "pof-style-072",
+    "name": "Kids’ T-shirt · 08",
+    "category": "Everyday tops",
+    "price": 6500,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-t-shirt-1-10-years-style-08.jpeg",
+    "description": "Kids’ T-shirt from POF Collections, available for ages 1–10 years.",
+    "ageRange": "1–10 years"
+  },
+  {
+    "id": "pof-style-073",
+    "name": "Kids’ T-shirt · 09",
+    "category": "Everyday tops",
+    "price": 6500,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-t-shirt-1-10-years-style-09.jpeg",
+    "description": "Kids’ T-shirt from POF Collections, available for ages 1–10 years.",
+    "ageRange": "1–10 years"
+  },
+  {
+    "id": "pof-style-074",
+    "name": "Kids’ T-shirt · 10",
+    "category": "Everyday tops",
+    "price": 6500,
+    "originalPrice": null,
+    "image": "/assets/pof-products/kids-t-shirt-1-10-years-style-10.jpeg",
+    "description": "Kids’ T-shirt from POF Collections, available for ages 1–10 years.",
+    "ageRange": "1–10 years"
+  }
+]

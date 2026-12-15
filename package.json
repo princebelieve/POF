@@ -1,0 +1,21 @@
+{
+  "name": "pof-collections",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "overrides": {
+    "express": {
+      "qs": "^6.16.3"
+    },
+    "qs": "^6.16.3"
+  },
+  "scripts": {
+    "dev": "npm run dev --workspace client",
+    "build": "npm run build --workspace client",
+    "preview": "npm run preview --workspace client",
+    "server:dev": "npm run dev --workspace server",
+    "server:start": "npm run start --workspace server"
+  }
+}
