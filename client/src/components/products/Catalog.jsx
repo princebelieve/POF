@@ -29,12 +29,27 @@ export default function Catalog({ category = 'All', title = 'Shop', search = '',
     return filtered;
   }, [products, category, brand, query, minPrice, maxPrice, sort]);
 
-  const availableCategories = [...new Set(products.map((product) => product.category).filter(Boolean))]
-    .sort((a, b) => a.localeCompare(b));
+  const availableCategories = useMemo(() => [...new Set(products.map((product) => product.category).filter(Boolean))]
+    .sort((a, b) => a.localeCompare(b)), [products]);
+  const spotlight = useMemo(() => {
+    const grouped = availableCategories.map((item) => products.filter((product) => product.category?.toLowerCase() === item.toLowerCase()));
+    const mixed = [];
+    for (let offset = 0; offset < Math.max(...grouped.map((group) => group.length), 0); offset += 1) {
+      grouped.forEach((group) => { if (group[offset]) mixed.push(group[offset]); });
+    }
+    return mixed.slice(0, 8);
+  }, [availableCategories, products]);
 
   return (
     <main className="page catalog-page">
       <div className="catalog-banner"><h1>{title}</h1></div>
+
+      {spotlight.length > 0 && <section className="catalog-spotlight" aria-label="Featured pieces across the collection">
+        <div className="catalog-spotlight-heading"><div><span>THE POF EDIT</span><h2>A little look around.</h2><p>Explore favourite styles from across the collection.</p></div><Link to="/shop">ALL STYLES <span aria-hidden="true">↗</span></Link></div>
+        <div className="catalog-spotlight-track">{spotlight.map((product, index) => <Link className="catalog-spotlight-card" key={product._id || product.id} to={`/product/${product._id || product.id}`}>
+          <span className="catalog-spotlight-number">0{index + 1}</span><img src={product.image} alt={product.name} /><small>{product.category}</small><strong>{product.name}</strong><b>₦{Number(product.price || 0).toLocaleString('en-NG')}</b>
+        </Link>)}</div>
+      </section>}
 
       <form className="catalog-search" onSubmit={(event) => event.preventDefault()} role="search">
         <span aria-hidden="true">⌕</span>
