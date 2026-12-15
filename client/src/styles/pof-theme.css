@@ -267,6 +267,154 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
   .pof-home .home-hero-image,.pof-home .home-hero-copy,.pof-product-promo .home-promo-image { animation: none !important; }
   .home-hero-artwork-cta,.pof-product-promo,.pof-product-promo .pof-promo-frame::after,.pof-home .home-product-grid .product-card { transition: none !important; }
 }
+
+/* Keep campaign copy and product photography in separate, readable panels. */
+.pof-home .home-carousel { display: grid; grid-template-columns: minmax(0,.92fr) minmax(0,1.08fr); grid-template-rows: minmax(0,1fr); align-items: stretch; height: min(660px,calc(100vh - 165px)); min-height: 560px; margin: 14px clamp(12px,2vw,30px) 0; background: linear-gradient(125deg,#164b49,#0d5d59); }
+.pof-home .home-carousel::before { display: none; }
+.pof-home .home-carousel>.home-hero-copy { position: relative; top: auto; left: auto; grid-area: 1 / 1 / 2 / 2 !important; align-self: center; width: auto; max-width: 720px; padding: clamp(34px,5vw,78px); opacity: 1; transform: none; animation: none; }
+.pof-home .home-hero-copy .pof-kicker { color: #f3e8d1; text-shadow: none; }
+.pof-home .home-hero-brand { color: #ffc0a6; font-size: 9px; letter-spacing: .12em; text-shadow: none; }
+.pof-home .home-hero-copy h1 { max-width: 670px; color: #fff; font-size: clamp(42px,4.8vw,70px); line-height: 1.02; letter-spacing: -.055em; text-shadow: none; }
+.pof-home .home-hero-copy h1 em { color: #ffbea4; }
+.pof-home .home-hero-description { max-width: 470px; color: #f3f4e9 !important; font-size: clamp(14px,1.15vw,16px); text-shadow: none; }
+.pof-home .home-hero-copy .pof-hero-actions { gap: 18px; margin-top: 25px; }
+.pof-home .home-hero-secondary { color: #fff; text-shadow: none; }
+.pof-home .home-hero-note { color: #d6e8db; }
+.pof-home .home-carousel>.home-hero-visual { position: relative !important; z-index: 1; grid-area: 1 / 2 / 2 / 3 !important; display: grid; min-width: 0; min-height: 100%; place-items: center; overflow: hidden; background: radial-gradient(ellipse at 72% 25%,#fff 0%,#f6f4e7 35%,transparent 74%),linear-gradient(135deg,#e6eee2,#f1e1d4 58%,#c8dfd1); }
+.pof-home .home-hero-visual::before { position: absolute; z-index: 2; inset: 13px; border: 1px solid #ffffffc9; content: ''; pointer-events: none; }
+.pof-home .home-hero-visual::after { position: absolute; z-index: 0; top: 10%; right: 8%; width: min(31vw,360px); aspect-ratio: 1; border: 1px solid #fff9; border-radius: 50%; box-shadow: 0 0 0 12px #ffffff2c,0 0 0 25px #ffffff17; content: ''; }
+.pof-home .home-hero-visual .home-hero-image { position: relative !important; z-index: 1; inset: auto !important; width: 100%; height: 100%; min-height: 0; padding: clamp(22px,4vw,58px) clamp(28px,4vw,60px) 76px; object-fit: contain; object-position: center; animation: pof-product-reveal .65s ease both; }
+.pof-home .pof-hero-photo-label { position: absolute; z-index: 3; top: 31px; left: 34px; display: flex; align-items: center; gap: 10px; color: #32766d; font-size: 9px; font-weight: 800; letter-spacing: .16em; }
+.pof-home .pof-hero-photo-label i,.pof-home .pof-hero-product-tag>i { width: 27px; height: 1px; background: linear-gradient(90deg,#22847a,#ef9b7c); }
+.pof-home .pof-hero-product-tag { position: absolute; z-index: 3; bottom: 36px; left: 34px; display: grid; gap: 4px; min-width: 190px; padding: 13px 16px; border: 1px solid #ffffffc4; background: linear-gradient(125deg,#fffc,#f4f6e9eF 60%,#f8dfd1ed); box-shadow: inset 0 1px #fff,0 8px 20px #345c4d18; }
+.pof-home .pof-hero-product-tag small { color: #428078; font-size: 8px; font-weight: 800; letter-spacing: .14em; }
+.pof-home .pof-hero-product-tag b { color: #174b49; font-size: 15px; font-weight: 700; }
+.pof-home .pof-hero-product-tag>i { width: auto; height: auto; background: none; color: #71847b; font-size: 10px; font-style: normal; }
+.pof-home .pof-hero-visual-count { position: absolute; z-index: 3; top: 27px; right: 34px; display: flex; align-items: center; gap: 9px; color: #657c72; font-size: 9px; letter-spacing: .13em; }
+.pof-home .pof-hero-visual-count:first-letter { color: #c7775d; }
+.pof-home .pof-hero-visual-count i { width: 29px; height: 1px; background: linear-gradient(90deg,#168178,#eca087); }
+.pof-home .home-hero-artwork-cta { border-color: #f2d2b7; background: linear-gradient(112deg,#dcebe2 0%,#fff 24%,#a8cec0 47%,#ffd1b7 63%,#eaf2e7 82%,#b6d5c5 100%); color: #124b49; text-shadow: none; box-shadow: inset 0 1px #ffffff, inset 0 -1px #9ab6a74d,0 7px 18px #001d1c30; }
+.pof-home .home-hero-artwork-cta:hover { color: #124b49; box-shadow: inset 0 1px #fff,0 11px 25px #001d1c3d; }
+.pof-home .home-hero-controls { right: 28px; bottom: 24px; }
+.pof-home .home-hero-scroll { z-index: 3; top: auto; right: 24px; bottom: 110px; color: #41766c; text-shadow: none; }
+.pof-home .home-hero-arrow { border: 1px solid #fff; background: linear-gradient(125deg,#dcebe2,#fff 32%,#9fc9ba 62%,#f4c9b1); color: #175a55; box-shadow: inset 0 1px #fff,0 6px 14px #44695431; }
+.pof-home .home-hero-arrow.next { border-color: #f6ddd0; background: linear-gradient(125deg,#f5ddd0,#fff2e8 35%,#f2ae92 66%,#d77c68); color: #653f36; }
+.pof-home .home-hero-arrow:hover { color: #104b47; }
+@keyframes pof-product-reveal { from { opacity: .65; transform: translateY(8px) scale(.99); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@media (max-width: 899px) {
+  .pof-home .home-carousel { grid-template-columns: minmax(0,.98fr) minmax(0,1.02fr); height: 570px; min-height: 0; }
+  .pof-home .home-carousel>.home-hero-copy { padding: 35px 26px 72px; }
+  .pof-home .home-hero-copy h1 { font-size: clamp(40px,6vw,64px); }
+  .pof-home .home-hero-note { display: none; }
+  .pof-home .home-hero-visual .home-hero-image { padding: 58px 18px 82px; }
+  .pof-home .pof-hero-photo-label { top: 24px; left: 23px; font-size: 7px; }
+  .pof-home .pof-hero-product-tag { bottom: 30px; left: 23px; min-width: 155px; padding: 10px 12px; }
+  .pof-home .home-hero-scroll { display: none; }
+}
+@media (max-width: 600px) {
+  .pof-home .home-carousel { grid-template-columns: 1fr; grid-template-rows: minmax(300px,auto) 320px; height: auto; min-height: 0; margin: 8px 7px 0; }
+  .pof-home .home-carousel>.home-hero-copy { grid-area: 1 / 1 / 2 / 2 !important; padding: 31px 25px 26px; }
+  .pof-home .home-hero-copy .pof-kicker { margin-bottom: 14px; font-size: 8px; }
+  .pof-home .home-hero-brand { margin-bottom: 10px; font-size: 8px; }
+  .pof-home .home-hero-copy h1 { margin-bottom: 12px; font-size: clamp(39px,11vw,56px); }
+  .pof-home .home-hero-description { max-width: 400px; font-size: 12px; }
+  .pof-home .home-hero-copy .pof-hero-actions { gap: 14px; margin-top: 16px; }
+  .pof-home .home-hero-secondary { font-size: 10px; }
+  .pof-home .home-carousel>.home-hero-visual { grid-area: 2 / 1 / 3 / 2 !important; min-height: 320px; }
+  .pof-home .home-hero-visual .home-hero-image { padding: 45px 25px 76px; }
+  .pof-home .pof-hero-photo-label { top: 20px; left: 22px; }
+  .pof-home .pof-hero-product-tag { bottom: 22px; left: 22px; }
+  .pof-home .pof-hero-visual-count { top: 18px; right: 21px; }
+  .pof-home .home-hero-controls { right: 18px; bottom: 15px; left: 160px; gap: 7px; }
+  .pof-home .home-hero-dots { gap: 8px; margin-right: auto; }
+  .pof-home .home-hero-arrow { width: 35px; height: 35px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pof-home .home-hero-visual .home-hero-image { animation: none; }
+}
+.topbar { height: 98px; border-bottom: 1px solid #d6e3d9; background: linear-gradient(180deg,#fff 0%,#fdfcf6 78%,#f2e6dc 100%); box-shadow: 0 3px 15px #184c4310; }
+.topbar .logo { width: 220px; height: 92px; gap: 0; }
+.topbar .logo img { width: 55px; height: 55px; border-radius: 0; object-fit: contain; }
+.topbar .logo span { color: #145d59; font-size: 14px; font-weight: 800; letter-spacing: .17em; line-height: 1.1; text-transform: uppercase; }
+.topbar .logo small { color: #71847a; font-size: 8px; letter-spacing: .18em; }
+.store-footer-brand>a img { width: 88px; height: 88px; border-radius: 0; object-fit: contain; }
+@media (max-width: 899px) {
+  .topbar { height: 78px; }
+  .topbar .logo { width: 160px; height: 74px; }
+  .topbar .logo img { width: 38px; height: 38px; }
+  .topbar .logo span { font-size: 10px; }
+  .topbar .logo small { font-size: 6px; letter-spacing: .13em; }
+}
+.about-head { padding: 9px 3px; color: #17635e; font-size: 12px; font-weight: 800; letter-spacing: .05em; text-underline-offset: 5px; }
+.about-head:hover { color: #b76250; text-decoration: underline; }
+.pof-about-image img { max-height: 640px; object-fit: cover; object-position: center 30%; }
+@media (max-width: 1099px) { .about-head { display: none; } }
+
+/* DES-style wide campaign slides, using the POF campaign art supplied in assets. */
+.pof-home .home-carousel { position: relative; display: block; isolation: isolate; height: min(680px,calc(100vh - 160px)); min-height: 560px; margin: 14px clamp(12px,2vw,30px) 0; overflow: hidden; background: #f4eee4; }
+.pof-home .home-carousel::before { display: none; }
+.pof-home .pof-hero-campaign-image { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; animation: home-campaign-drift 12s ease-out both; }
+.pof-home .pof-hero-copy-panel { position: absolute; z-index: 1; inset: 0 auto 0 0; display: flex; align-items: center; width: min(62%,790px); padding: clamp(35px,5vw,78px); background: linear-gradient(100deg,#f8f3e9 0%,#f8f3e9f7 62%,#f8f3e9e8 78%,#f8f3e9a6 91%,#f8f3e900 100%); }
+.pof-home .home-carousel>.pof-hero-copy-panel>.home-hero-copy { position: relative; inset: auto; width: 100%; max-width: 650px; padding: 0; opacity: 1; transform: none; animation: none; color: #174b49; }
+.pof-home .home-hero-copy .pof-kicker { margin: 0 0 23px; color: #17756e; font-size: 10px; text-shadow: none; }
+.pof-home .home-hero-brand { margin: 0 0 16px; color: #b86b56; font-size: 10px; font-weight: 800; letter-spacing: .15em; text-shadow: none; }
+.pof-home .home-hero-copy h1 { max-width: 680px; margin: 0 0 19px; color: #164b4b; font-size: clamp(44px,5.6vw,78px); font-weight: 500; line-height: .99; letter-spacing: -.06em; text-shadow: none; text-transform: uppercase; }
+.pof-home .home-hero-copy h1 em { color: #df8068; }
+.pof-home .home-hero-description { max-width: 440px; margin: 0; color: #4c6761 !important; font-size: clamp(13px,1.05vw,15px); line-height: 1.75; text-shadow: none; }
+.pof-home .home-hero-copy .pof-hero-actions { display: flex; align-items: center; gap: 18px; margin-top: 24px; }
+.pof-home .home-carousel .home-hero-artwork-cta { position: relative; left: auto; bottom: auto; }
+.pof-home .home-hero-secondary { color: #17635e; text-shadow: none; }
+.pof-home .home-hero-note { margin-top: 24px; color: #637970; }
+.pof-home .home-hero-note b { color: #174b49; }
+.pof-home .home-hero-note>span:first-child { border-color: #c1d7c9; background: linear-gradient(135deg,#d8e9df,#fff 36%,#efb79a 69%,#8eb9a8); color: #16635e; box-shadow: inset 0 1px #fff,0 5px 13px #315d4b20; }
+.pof-home .home-hero-artwork-cta { border: 1px solid #e8c5a9; background: linear-gradient(110deg,#cfe2d6 0%,#fff 24%,#a8cec0 45%,#ffd0b6 63%,#e8f0e5 84%,#b3d1c0 100%); color: #124b49; text-shadow: none; box-shadow: inset 0 1px #fff,inset 0 -1px #9ab6a74d,0 7px 18px #315d4b20; }
+.pof-home .home-hero-artwork-cta:hover { color: #124b49; box-shadow: inset 0 1px #fff,0 11px 24px #315d4b2e; }
+.pof-carousel-count { position: absolute; z-index: 3; top: 25px; right: 27px; display: flex; align-items: center; gap: 9px; color: #506b63; font-size: 9px; letter-spacing: .14em; }
+.pof-carousel-count b { color: #bb6f58; font-size: 14px; }
+.pof-carousel-count i { width: 28px; height: 1px; background: linear-gradient(90deg,#188078,#e89173); }
+.pof-home .home-hero-controls { right: 27px; bottom: 23px; }
+.pof-home .home-hero-dots button { border: 1px solid #fff; background: #176e6859; box-shadow: 0 1px 5px #183f3340; }
+.pof-home .home-hero-dots button.active { border: 4px solid #f2b39a; background: #176e68; box-shadow: 0 0 0 2px #fff; }
+.pof-home .home-hero-arrow { border: 1px solid #c0d8c8; background: linear-gradient(125deg,#d9e9df,#fff 35%,#a4cdbb 65%,#f3c9b0); color: #175852; box-shadow: inset 0 1px #fff,0 6px 14px #315d4b24; }
+.pof-home .home-hero-arrow.next { border-color: #f0c8b2; background: linear-gradient(125deg,#f3ddd1,#fff2e8 35%,#eead90 66%,#d37c68); color: #653f36; }
+.pof-home .home-hero-scroll { z-index: 2; top: auto; right: 23px; bottom: 100px; color: #fff; text-shadow: 0 1px 4px #174b4980; }
+.pof-category-section .home-section-title { margin-bottom: 26px; }
+.pof-category-tiles { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 14px; }
+.pof-category-tiles>a { position: relative; display: block; aspect-ratio: 1.13; overflow: hidden; border: 1px solid #d5dfd4; background: #e8eee4; box-shadow: inset 0 1px #fff,0 8px 20px #1a51430f; }
+.pof-category-tiles>a::after { position: absolute; inset: 38% 0 0; background: linear-gradient(0deg,#113f3be8 0%,#174b496e 52%,transparent 100%); content: ''; }
+.pof-category-tiles img { width: 100%; height: 100%; object-fit: cover; transition: transform .45s ease; }
+.pof-category-tiles>a:hover img { transform: scale(1.045); }
+.pof-category-tiles>a>span { position: absolute; z-index: 1; right: 17px; bottom: 17px; left: 17px; display: flex; flex-direction: column; gap: 5px; color: #fff; font-size: clamp(14px,1.5vw,19px); font-weight: 700; }
+.pof-category-tiles>a>span small { color: #e0eee3; font-size: 9px; font-weight: 500; letter-spacing: .06em; }
+.pof-category-tiles>a>svg { position: absolute; z-index: 1; right: 17px; bottom: 26px; color: #ffd0b7; }
+@media (max-width: 899px) {
+  .pof-home .home-carousel { height: 570px; min-height: 0; }
+  .pof-home .pof-hero-copy-panel { width: 66%; padding: 35px 26px 60px; }
+  .pof-home .home-hero-copy h1 { font-size: clamp(40px,6vw,64px); }
+  .pof-home .home-hero-note { display: none; }
+  .pof-category-tiles { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 600px) {
+  .pof-home .home-carousel { height: 620px; margin: 8px 7px 0; }
+  .pof-home .pof-hero-campaign-image { object-position: 73% center; }
+  .pof-home .pof-hero-copy-panel { inset: 0 0 auto; width: 100%; min-height: 390px; align-items: flex-start; padding: 28px 23px 55px; background: linear-gradient(180deg,#f8f3e9 0%,#f8f3e9f8 78%,#f8f3e9d9 92%,#f8f3e900 100%); }
+  .pof-home .home-hero-copy .pof-kicker { margin-bottom: 15px; font-size: 8px; }
+  .pof-home .home-hero-brand { margin-bottom: 10px; font-size: 8px; }
+  .pof-home .home-hero-copy h1 { margin-bottom: 12px; font-size: clamp(39px,10vw,56px); }
+  .pof-home .home-hero-description { max-width: 360px; font-size: 11px; }
+  .pof-home .home-hero-copy .pof-hero-actions { gap: 14px; margin-top: 15px; }
+  .pof-home .home-hero-secondary { font-size: 10px; }
+  .pof-home .home-hero-controls { right: 15px; bottom: 15px; left: auto; gap: 7px; }
+  .pof-home .home-hero-dots { gap: 8px; margin-right: 5px; }
+  .pof-home .home-hero-arrow { width: 35px; height: 35px; }
+  .pof-carousel-count { top: auto; right: 18px; bottom: 71px; }
+  .pof-home .home-hero-scroll { display: none; }
+  .pof-category-tiles>a { aspect-ratio: .96; }
+  .pof-category-tiles>a>span { right: 11px; bottom: 13px; left: 11px; font-size: 12px; }
+  .pof-category-tiles>a>span small { font-size: 8px; }
+  .pof-category-tiles>a>svg { right: 10px; bottom: 21px; width: 14px; }
+}
+@media (prefers-reduced-motion: reduce) { .pof-home .pof-hero-campaign-image,.pof-category-tiles img { animation: none !important; transition: none !important; } }
 .pof-bottom-callout .pof-kicker { margin: 9px 0 15px; }
 .pof-bottom-callout h2 { font-size: clamp(36px, 5vw, 58px); }
 .pof-bottom-callout>div>p:last-child { color: #728580; font-size: 14px; }

@@ -11,19 +11,28 @@ const slideCopy = [
   ['Ready for their', 'next.', 'Comfortable, colourful style for all the growing-up days.'],
 ];
 
+const campaignImageFor = (category) => {
+  const name = category.toLowerCase();
+  if (name.includes('denim')) return '/assets/kidswear-campaign-denim-girl.webp';
+  if (name.includes('girl') || name.includes('premium')) return '/assets/kidswear-campaign-girls-pink-dress.webp';
+  if (name.includes('top') || name.includes('shirt')) return '/assets/kidswear-campaign-soft-essentials.webp';
+  return '/assets/kidswear-campaign-boys-blue-set.webp';
+};
+
 function HeroCarousel({ products, categories }) {
   const slides = useMemo(() => {
     const picked = [];
     categories.forEach((category) => {
       const product = products.find((item) => item.category?.toLowerCase() === category.toLowerCase());
       if (product && !picked.some((slide) => slide.product._id === product._id && slide.product.id === product.id)) {
-        picked.push({ category, product });
+        picked.push({ category, product, heroImage: campaignImageFor(category) });
       }
     });
     products.forEach((product) => {
       if (picked.length >= 4) return;
       if (!picked.some((slide) => (slide.product._id || slide.product.id) === (product._id || product.id))) {
-        picked.push({ category: product.category || 'POF favourites', product });
+        const category = product.category || 'POF favourites';
+        picked.push({ category, product, heroImage: campaignImageFor(category) });
       }
     });
     return picked.slice(0, 4);
@@ -39,7 +48,7 @@ function HeroCarousel({ products, categories }) {
 
   if (!slides.length) return null;
   const slide = slides[activeIndex];
-  const productPath = `/product/${slide.product._id || slide.product.id}`;
+  const categoryPath = `/category/${encodeURIComponent(slide.category)}`;
   const [heading, subheading, description] = slideCopy[activeIndex % slideCopy.length];
   const changeSlide = (step) => setActive((current) => (current + step + slides.length) % slides.length);
 
@@ -48,21 +57,21 @@ function HeroCarousel({ products, categories }) {
       if (event.key === 'ArrowLeft') changeSlide(-1);
       if (event.key === 'ArrowRight') changeSlide(1);
     }}>
-      <img key={slide.product.image} className="home-hero-image home-hero-image-artwork" src={slide.product.image} alt="" aria-hidden="true" />
-      <div className="home-hero-shade" />
-        <div key={`${activeIndex}-copy`} className="pof-hero-copy home-hero-copy">
+      <img key={slide.heroImage} className="pof-hero-campaign-image" src={slide.heroImage} alt="" aria-hidden="true" />
+      <div className="pof-hero-copy-panel">
+      <div key={`${activeIndex}-copy`} className="pof-hero-copy home-hero-copy">
         <p className="pof-kicker"><Sparkles size={15} /> POF COLLECTIONS <span>·</span> BENIN CITY</p>
         <p className="home-hero-brand">THE LITTLE JOY EDIT&nbsp; / &nbsp;{slide.category.toUpperCase()}</p>
         <h1>{heading}<br /><em>{subheading}</em></h1>
         <p className="home-hero-description">{description} Discover our {slide.category.toLowerCase()} and find a new favourite for your little one.</p>
         <div className="pof-hero-actions">
-          <Link className="home-hero-artwork-cta" to={productPath}>Shop this look <ArrowRight size={17} /></Link>
+          <Link className="home-hero-artwork-cta" to={categoryPath}>Shop this collection <ArrowRight size={17} /></Link>
           <Link className="pof-hero-secondary" to="/shop">Explore all styles</Link>
         </div>
         <div className="pof-hero-note"><span>✿</span><span>Picked with care<br /><b>for every little one</b></span></div>
       </div>
-      <Link className="home-hero-image-link" to={productPath} aria-label={`Shop ${slide.product.name}`} />
-      <div className="home-hero-scroll"><ArrowDown size={15} /> SCROLL TO DISCOVER</div>
+      </div>
+      <span className="pof-carousel-count"><b>0{activeIndex + 1}</b><i />0{slides.length}</span>
       <div className="home-hero-controls" aria-label="Hero carousel controls">
         <div className="home-hero-dots" role="group" aria-label="Choose a featured collection">
           {slides.map((item, index) => <button key={item.product._id || item.product.id} type="button" className={index === activeIndex ? 'active' : ''} aria-label={`Show ${item.category}`} aria-current={index === activeIndex ? 'true' : undefined} onClick={() => setActive(index)} />)}
@@ -70,7 +79,7 @@ function HeroCarousel({ products, categories }) {
         <button className="home-hero-arrow" type="button" aria-label="Previous collection" onClick={() => changeSlide(-1)}><ArrowLeft size={19} /></button>
         <button className="home-hero-arrow next" type="button" aria-label="Next collection" onClick={() => changeSlide(1)}><ArrowRight size={19} /></button>
       </div>
-      <span className="pof-carousel-count"><b>0{activeIndex + 1}</b><i />0{slides.length}</span>
+      <div className="home-hero-scroll"><ArrowDown size={15} /> SCROLL TO DISCOVER</div>
     </section>
   );
 }
@@ -123,9 +132,10 @@ export default function Home() {
         </section>
         <section className="home-categories-section pof-category-section">
           <div className="home-section-title"><div><span>SHOP THEIR NEXT FAVOURITE</span><h2>Little looks, by collection.</h2></div><Link to="/shop">ALL COLLECTIONS <ArrowRight size={16} /></Link></div>
-          <nav className="home-category-grid" aria-label="Browse product categories">{availableCategories.map((category) => {
+          <nav className="pof-category-tiles" aria-label="Browse product categories">{availableCategories.map((category, index) => {
             const count = products.filter((product) => product.category?.toLowerCase() === category.toLowerCase()).length;
-            return <Link key={category} to={`/category/${encodeURIComponent(category)}`}><span>{category}</span><small>{count} {count === 1 ? 'style' : 'styles'}</small><ArrowRight size={16} /></Link>;
+            const collectionImages = ['/assets/kidswear-boys-outfit-flatlay.webp','/assets/kidswear-assorted-outfit-flatlay.webp','/assets/kids-denim-collection-display.webp','/assets/kids-girls-dress-collection-display.webp'];
+            return <Link key={category} to={`/category/${encodeURIComponent(category)}`}><img src={collectionImages[index % collectionImages.length]} alt="" /><span>{category}<small>{count} {count === 1 ? 'style' : 'styles'}</small></span><ArrowRight size={16} /></Link>;
           })}</nav>
         </section>
       </div>

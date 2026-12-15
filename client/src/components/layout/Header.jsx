@@ -78,9 +78,10 @@ export default function Header() {
           <button className="head-icon hamburger" onClick={() => { setDrawer(true); setTab('categories'); }} aria-label="Open navigation"><Menu /></button>
           <button className="head-icon compare" onClick={() => nav('/compare')} title="Compare"><Scale /><i>{compare.length}</i></button>
         </div>
-        <Link className="logo" to="/" aria-label="POF Collections home"><img src="/pof-collections-logo.jpeg" alt="POF Collections" /><span>POF Collections</span><small>KIDSWEAR · BENIN CITY</small></Link>
+        <Link className="logo" to="/" aria-label="POF Collections home"><img src="/pof-collections-emblem.jpeg" alt="" /><span>POF Collections</span><small>KIDSWEAR · BENIN CITY</small></Link>
         <div className="header-group header-group-right">
           <button className="head-icon cart-head" onClick={() => nav('/cart')} aria-label={`Cart, ${cartCount} items`}><CartIcon /><i>{cartCount}</i></button>
+          <Link className="about-head" to="/about">About</Link>
           <Link className="account-head" to={role === 'admin' ? '/admin' : role ? '/account' : '/sign-in'} aria-label={role === 'admin' ? 'Admin dashboard' : role ? 'My account' : 'Sign in'}><UserRound /><span>{role === 'admin' ? 'Admin dashboard' : role ? 'My account' : 'Sign in'}</span></Link>
           {!role && <Link className="signup-head" to="/sign-up">Sign up</Link>}
           {role && <button className="signout-head" type="button" onClick={signOut}><LogOut size={17} /><span>Sign out</span></button>}
@@ -100,7 +101,7 @@ export default function Header() {
             </div>
             <div className="drawer-links">
               {tab === 'categories'
-                ? categories.map((category) => <Link key={category} to={`/category/${encodeURIComponent(category)}`} onClick={() => setDrawer(false)}>{category.toUpperCase()}</Link>)
+                ? <>{categories.map((category) => <Link key={category} to={`/category/${encodeURIComponent(category)}`} onClick={() => setDrawer(false)}>{category.toUpperCase()}</Link>)}<Link to="/about" onClick={() => setDrawer(false)}>OUR STORY</Link></>
                 : <>{menuItems.map(([label, path]) => <Link key={path} to={path} onClick={() => setDrawer(false)}>{label}</Link>)}{role === 'admin' && <Link to="/admin" onClick={() => setDrawer(false)}>Admin dashboard</Link>}</>}
             </div>
             {role ? <button className="drawer-account-link" type="button" onClick={signOut}><LogOut size={21} />Sign out</button> : <Link className="drawer-account-link" to="/sign-in" onClick={() => setDrawer(false)}><UserRound size={21} />Sign in</Link>}

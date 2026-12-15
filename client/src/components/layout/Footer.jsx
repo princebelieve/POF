@@ -9,7 +9,7 @@ export default function Footer() {
     <footer className="store-footer">
       <div className="store-footer-grid">
         <section className="store-footer-brand">
-          <Link to="/" aria-label="POF Collections home"><img src="/pof-collections-logo.jpeg" alt="POF Collections" /></Link>
+          <Link to="/" aria-label="POF Collections home"><img src="/pof-collections-emblem.jpeg" alt="" /></Link>
           <p className="store-footer-brand-name">POF Collections</p>
           <p className="store-footer-tagline">Quality, style &amp; affordability for every little one.</p>
           <address><span>Benin City, Edo State, Nigeria</span><a href="https://whatsapp.com/channel/0029Vb5hZ4IDZ4Lh8gKgSS1y" target="_blank" rel="noreferrer">Follow our WhatsApp channel</a></address>
