@@ -708,3 +708,24 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
  .pof-reveal,.pof-reveal.is-visible { opacity:1; transform:none; transition:none; }
  .pof-home .home-promo-image { animation:none!important; }
 }
+.footer-payment-methods { grid-template-columns:40px minmax(0,1fr); }
+.footer-payment-methods>svg { grid-column:1; grid-row:1 / span 2; }
+.footer-payment-copy { grid-column:2; grid-row:1; }
+.payment-method-logos { grid-column:2; grid-row:2; display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:0; padding:0; list-style:none; }
+.payment-method-logos li { display:flex; align-items:center; justify-content:center; gap:5px; min-width:56px; min-height:34px; padding:5px 9px; border:1px solid #d9e7e3; border-radius:6px; background:#fff; color:#173f40; }
+.payment-method-logos .payment-logo-visa { color:#1434cb; font-size:31px; }
+.payment-method-logos .payment-logo-mastercard { color:#eb001b; font-size:30px; }
+.payment-method-logos .payment-logo-verve { color:#672c91; font-size:15px; font-weight:800; font-style:italic; letter-spacing:-.05em; }
+.payment-method-logos .payment-logo-bank { color:var(--pof-secondary); font-size:12px; font-weight:650; }
+.payment-method-logos .payment-logo-bank svg { width:19px; height:19px; }
+@media(max-width:600px) {
+ .footer-payment-methods { grid-template-columns:30px minmax(0,1fr); gap:10px 12px; }
+ .footer-payment-methods>svg { grid-column:1; grid-row:1 / span 2; }
+ .footer-payment-copy { grid-column:2; grid-row:1; }
+ .payment-method-logos { grid-column:2; grid-row:2; gap:6px; }
+ .payment-method-logos li { min-width:48px; min-height:30px; padding:3px 7px; }
+ .payment-method-logos .payment-logo-visa { font-size:27px; }
+ .payment-method-logos .payment-logo-mastercard { font-size:26px; }
+ .payment-method-logos .payment-logo-verve { font-size:13px; }
+ .payment-method-logos .payment-logo-bank { font-size:11px; }
+}
