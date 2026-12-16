@@ -26,6 +26,15 @@ export default function Catalog({ category = 'All', title = 'Shop', search = '',
     if (sort === 'low') filtered.sort((a, b) => (Number(a.price) || 0) - (Number(b.price) || 0));
     if (sort === 'high') filtered.sort((a, b) => (Number(b.price) || 0) - (Number(a.price) || 0));
     if (sort === 'name') filtered.sort((a, b) => a.name.localeCompare(b.name));
+    if (category === 'All' && sort === 'featured') {
+      const groups = [...new Set(filtered.map((product) => product.category || 'Other'))]
+        .map((name) => filtered.filter((product) => (product.category || 'Other') === name));
+      const mixed = [];
+      for (let index = 0; index < Math.max(...groups.map((group) => group.length), 0); index += 1) {
+        groups.forEach((group) => { if (group[index]) mixed.push(group[index]); });
+      }
+      return mixed;
+    }
     return filtered;
   }, [products, category, brand, query, minPrice, maxPrice, sort]);
 

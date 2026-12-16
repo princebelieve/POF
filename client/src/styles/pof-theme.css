@@ -566,6 +566,7 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
 .topbar .account-head { border-color:var(--pof-primary)!important; }
 .topbar .account-head:hover { background:var(--pof-secondary)!important; color:#fff!important; }
 .pof-home .home-carousel { position:relative; isolation:isolate; height:min(680px,calc(100svh - 82px)); min-height:560px; margin:0 clamp(12px,2vw,30px); overflow:hidden; background:#f7f2e9; }
+.pof-home .home-hero-copy { top:calc(50% + 30px); }
 .pof-home .home-carousel::before { display:none; }
 .pof-home .pof-hero-campaign-image { position:absolute; z-index:-1; inset:0; width:100%; height:100%; object-fit:cover; object-position:center; animation:home-campaign-drift 9s ease-out both; }
 .pof-home .home-hero-copy { position:absolute; z-index:2; top:50%; left:clamp(28px,6vw,100px); width:min(650px,49%); max-width:650px; padding:0; transform:translateY(-50%); animation:pof-campaign-copy-in .55s ease both!important; }
@@ -614,6 +615,8 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
 .pof-home .home-product-grid .product-photo { background:#f4faf8; }
 .pof-home .home-product-grid .product-name { color:#214d49; }
 .pof-home .home-product-grid .product-price { background:none; color:var(--pof-secondary); -webkit-text-fill-color:currentColor; }
+.product-info .product-price { display:flex; flex-wrap:wrap; align-items:baseline; gap:5px 9px; min-width:0; font-size:clamp(12px,1vw,15px); line-height:1.4; white-space:normal; overflow-wrap:anywhere; }
+.product-info .product-price del { flex:0 1 auto; color:#8a9692; font-size:.82em; font-weight:400; }
 .pof-home .home-product-grid .add-cart { border-radius:999px; background:var(--pof-secondary); color:#fff; }
 .pof-home .home-product-grid .add-cart:hover { background:#026e6c; }
 .pof-home .home-category-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }
@@ -627,7 +630,7 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
 @keyframes pof-campaign-copy-in { from { opacity:0; transform:translateY(calc(-50% + 15px)); } to { opacity:1; transform:translateY(-50%); } }
 @media(max-width:899px) {
  .pof-home .home-carousel { height:570px; min-height:0; }
- .pof-home .home-hero-copy { left:5%; width:54%; }
+ .pof-home .home-hero-copy { top:calc(50% + 16px); left:5%; width:54%; }
  .pof-home .home-hero-copy h1 { font-size:clamp(42px,7vw,64px); }
  .pof-home .home-promo-pair.pof-promo-pair { gap:12px; margin:36px 0 58px; }
  .pof-home .pof-product-promo { min-height:244px; padding:12px; }
@@ -638,14 +641,16 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
 @media(max-width:600px) {
  .pof-home .home-carousel { display:grid; grid-template-rows:260px auto; height:auto; min-height:0; margin:0 7px; overflow:hidden; background:#fff; }
  .pof-home .pof-hero-campaign-image { position:relative; z-index:0; inset:auto; width:100%; height:260px; object-position:70% 32%; }
- .pof-home .home-hero-copy { position:relative; top:auto; left:auto; width:auto; max-width:none; margin:0; padding:22px 18px 28px; transform:none; animation:pof-mobile-copy-in .45s ease both!important; }
+ .pof-home .home-hero-copy { position:relative; top:auto; left:auto; width:auto; max-width:none; margin:0; padding:24px 18px 28px; transform:none; animation:pof-mobile-copy-in .45s ease both!important; }
  .pof-home .home-hero-copy .pof-kicker { margin-bottom:12px; font-size:8px; }
  .pof-home .home-hero-brand { margin-bottom:9px; font-size:8px; }
- .pof-home .home-hero-copy h1 { margin-bottom:12px; font-size:clamp(37px,10vw,51px); }
- .pof-home .home-hero-copy .home-hero-description { max-width:460px; margin:0; color:#425e5b!important; font-size:12px; line-height:1.55; text-shadow:none; }
+ .pof-home .home-hero-copy h1 { margin:0 0 14px; font-size:clamp(40px,11vw,54px); line-height:1.02; }
+ .pof-home .home-hero-copy .home-hero-brand { font-size:10px; letter-spacing:.16em; }
+ .pof-home .home-hero-copy .home-hero-description { max-width:460px; margin:0; color:#425e5b!important; font:500 15px/1.55 Manrope,'DM Sans',Arial,sans-serif; }
  .pof-home .home-hero-copy h1 { text-shadow:none; }
- .pof-home .home-hero-copy .pof-hero-actions { gap:14px; margin-top:15px; }
- .pof-home .home-carousel .home-hero-artwork-cta { min-height:44px; padding:9px 16px; font-size:10px; }
+ .pof-home .home-hero-copy .pof-hero-actions { align-items:flex-start; flex-direction:column; gap:13px; margin-top:18px; }
+ .pof-home .home-carousel .home-hero-artwork-cta { width:auto; min-width:0; min-height:42px; gap:12px; padding:8px 13px 8px 17px; font-size:11px; }
+ .pof-home .home-carousel .home-hero-artwork-cta svg { width:24px; height:24px; padding:4px; }
  .pof-home .home-hero-note,.pof-home .home-hero-scroll { display:none; }
  .pof-home .pof-carousel-count { top:14px; right:14px; color:#244b47; }
  .pof-home .home-hero-controls { right:12px; bottom:12px; }

@@ -69,7 +69,7 @@ function HeroCarousel({ products, categories }) {
         <p className="pof-kicker"><Sparkles size={15} /> POF COLLECTIONS <span>·</span> BENIN CITY, NIGERIA</p>
         <p className="home-hero-brand">{slide.category ? `SHOP ${slide.category.toUpperCase()}` : 'STYLE FOR EVERY LITTLE ONE'}</p>
         <h1>Little Styles.<br /><em>Big Smiles!</em></h1>
-        <p className="home-hero-description">Quality, stylish and affordable kidswear for boys and girls, from babyhood through age 14. Nationwide and international delivery options.</p>
+        <p className="home-hero-description">{['Quality kidswear for boys and girls, from babyhood through age 14. Nationwide and international delivery.', 'Comfortable everyday outfits and special occasion styles, chosen for growing kids.', 'Accessories and playful looks for little ones and big kids alike. Shop online from anywhere.'][safeIndex]}</p>
         <div className="pof-hero-actions">
           <Link className="home-hero-artwork-cta" to={destination}>Shop this collection <ArrowRight size={18} /></Link>
           <Link className="pof-hero-secondary" to="/shop">Explore all styles</Link>
@@ -135,7 +135,16 @@ export default function Home() {
   const { products, categories } = useStore();
   const [bestsellers, setBestsellers] = useState([]);
   const [salesDataLoaded, setSalesDataLoaded] = useState(false);
-  const newestProducts = useMemo(() => products.slice(0, 10), [products]);
+  const variedProducts = useMemo(() => {
+    const groups = [...new Set(products.map((product) => product.category || 'Other'))]
+      .map((category) => products.filter((product) => (product.category || 'Other') === category));
+    const mixed = [];
+    for (let index = 0; index < Math.max(...groups.map((group) => group.length), 0); index += 1) {
+      groups.forEach((group) => { if (group[index]) mixed.push(group[index]); });
+    }
+    return mixed;
+  }, [products]);
+  const newestProducts = useMemo(() => variedProducts.slice(0, 10), [variedProducts]);
   const bestsellersToShow = salesDataLoaded ? bestsellers : [];
 
   useEffect(() => {
@@ -153,11 +162,11 @@ export default function Home() {
       <HeroCarousel products={products} categories={categories} />
       <section className="pof-promise-strip"><div><PackageCheck /><span>Quality &amp; affordable<br /><b>kidswear and accessories</b></span></div><div><span className="naira-mark">₦</span><span>Prices that feel good<br /><b>easy online shopping</b></span></div><div><MapPin /><span>Based in Benin City<br /><b>ships across Nigeria &amp; worldwide</b></span></div><div><ShieldCheck /><span>Shopping with confidence<br /><b>friendly customer care</b></span></div></section>
       <div className="home-page-content pof-home-content" id="home-content">
-        <FeaturePromos products={products} />
+        <FeaturePromos products={variedProducts} />
         <section className="home-products-section"><SectionTitle eyebrow={bestsellersToShow.length ? 'MOST ORDERED IN THE LAST 7 DAYS' : 'FROM THE CURRENT COLLECTION'} title={bestsellersToShow.length ? 'Popular styles' : 'Discover the collection'} />{bestsellersToShow.length ? <ProductGrid items={bestsellersToShow.slice(0, 10)} className="home-product-grid" /> : <ProductGrid items={newestProducts} className="home-product-grid" />}</section>
         <BestSellingCategories products={products} categories={categories} />
         <section className="home-products-section home-new-arrivals"><SectionTitle eyebrow="JUST ADDED TO THE COLLECTION" title="New Arrivals" /><ProductGrid items={newestProducts.slice(0, 4)} className="home-product-grid" /></section>
-        <EditorChoice products={products} />
+        <EditorChoice products={variedProducts} />
       </div>
       <section className="pof-story-band"><div className="pof-story-seal"><span>POF</span><b>✿</b><small>FOR LITTLE ONES</small></div><div><p className="pof-kicker">A NOTE FROM FAITH</p><h2>Growing up should<br />feel <em>like them.</em></h2><p>Hi, I’m Faith Osas. At POF Collections, I personally select stylish, quality clothes and accessories for boys and girls up to 14. We’re a retailer based in Benin City, making it easy to shop lovely styles at affordable prices, wherever you are.</p><Link to="/about" className="pof-story-link">OUR STORY <ArrowRight size={16} /></Link></div><div className="pof-story-scribble">For their<br /><i>big little</i><br />moments ♡</div></section>
       <section className="pof-bottom-callout"><div><Heart /><p className="pof-kicker">STYLE FOR ALL THE GROWING YEARS</p><h2>Dress them cute.<br /><em>Spend less. Smile more.</em></h2><p>Discover joyful kidswear, friendly service and delivery options in Nigeria and worldwide.</p></div><Link to="/shop" className="pof-button">Shop the collection <ArrowRight size={17} /></Link></section>
