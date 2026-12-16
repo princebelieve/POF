@@ -46,6 +46,20 @@ function ScrollToTop() {
     window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
   }, [pathname, search]);
 
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return undefined;
+    const targets = document.querySelectorAll('main:not(.pof-home) > section, main:not(.pof-home) > header, .pof-home-content > section, .pof-story-band, .pof-bottom-callout');
+    targets.forEach((element) => element.classList.add('pof-reveal'));
+    const observer = new IntersectionObserver((entries) => entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    }), { threshold: 0.12, rootMargin: '0px 0px -36px 0px' });
+    targets.forEach((element) => observer.observe(element));
+    return () => observer.disconnect();
+  }, [pathname, search]);
+
   return null;
 }
 
