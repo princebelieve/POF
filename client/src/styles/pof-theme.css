@@ -640,11 +640,11 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
 @media(max-width:600px) {
  .pof-home .home-carousel { display:block; position:relative; height:min(720px,calc(100svh - 73px)); min-height:560px; margin:0 7px; overflow:hidden; background:#f6e9dc; }
  .pof-home .pof-hero-campaign-image { position:absolute; z-index:-1; inset:0 auto 0 -12%; width:112%; height:100%; max-width:none; object-fit:contain; object-position:right center; transform:none; }
- .pof-home .home-hero-copy { position:absolute; top:52%; left:6%; width:68%; max-width:420px; margin:0; padding:0; transform:translateY(-50%); animation:none!important; }
+ .pof-home .home-hero-copy { position:absolute; top:48%; left:6%; width:88%; max-width:420px; margin:0; padding:0; transform:translateY(-50%); animation:none!important; }
  .pof-home .home-hero-copy .pof-kicker { margin-bottom:12px; font-size:8px; }
  .pof-home .home-hero-copy .pof-kicker,.pof-home .home-hero-copy .home-hero-brand,.pof-home .home-hero-copy h1,.pof-home .home-hero-copy .home-hero-description,.pof-home .home-hero-copy .pof-hero-secondary { text-shadow:0 1px 3px #fff9,0 0 10px #fff8; }
  .pof-home .home-hero-brand { margin-bottom:9px; font-size:8px; }
- .pof-home .home-hero-copy h1 { margin:0 0 14px; font-size:clamp(40px,11vw,54px); line-height:1.02; }
+ .pof-home .home-hero-copy h1 { max-width:100%; margin:0 0 14px; font-size:clamp(31px,9vw,40px); line-height:1.02; letter-spacing:-.055em; }
  .pof-home .home-hero-copy .home-hero-brand { font-size:10px; letter-spacing:.16em; }
  .pof-home .home-hero-copy .home-hero-description { max-width:460px; margin:0; color:#425e5b!important; font:500 16px/1.55 Manrope,'DM Sans',Arial,sans-serif; }
  .pof-home .home-hero-copy h1 { text-shadow:none; }
