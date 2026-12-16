@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Facebook, Instagram, MessageCircle, Music2 } from 'lucide-react';
+import { FaFacebookF, FaInstagram, FaTiktok, FaWhatsapp } from 'react-icons/fa';
 import { useStore } from '../../context/StoreContext';
 import { useInstallApp } from './InstallApp';
 
@@ -25,18 +25,17 @@ export default function Footer() {
         <details className="store-footer-group" open><summary>Shop by category</summary><nav>{categories.map((item) => <Link key={item} to={`/category/${encodeURIComponent(item)}`}>{item}</Link>)}</nav></details>
         <details className="store-footer-group" open><summary>Say hello</summary><nav>
           <div className="store-footer-socials" aria-label="POF Collections social media">
-            <a href="https://www.instagram.com/pofkiddieswear?evlk=MTUwbmNzcHBnanF4eA==" target="_blank" rel="noreferrer" aria-label="POF Collections on Instagram" title="Instagram"><Instagram aria-hidden="true" /></a>
-            <a href="https://www.facebook.com/share/19tT6UYbGL/" target="_blank" rel="noreferrer" aria-label="POF Collections on Facebook" title="Facebook"><Facebook aria-hidden="true" /></a>
-            <a href="https://www.tiktok.com/@pof_collections" target="_blank" rel="noreferrer" aria-label="POF Collections on TikTok" title="TikTok"><Music2 aria-hidden="true" /></a>
-            <a href="https://whatsapp.com/channel/0029Vb5hZ4IDZ4Lh8gKgSS1y" target="_blank" rel="noreferrer" aria-label="POF Collections WhatsApp channel" title="WhatsApp"><MessageCircle aria-hidden="true" /></a>
+            <a href="https://www.instagram.com/pofkiddieswear?evlk=MTUwbmNzcHBnanF4eA==" target="_blank" rel="noreferrer" aria-label="POF Collections on Instagram" title="Instagram"><FaInstagram aria-hidden="true" /></a>
+            <a href="https://www.facebook.com/share/19tT6UYbGL/" target="_blank" rel="noreferrer" aria-label="POF Collections on Facebook" title="Facebook"><FaFacebookF aria-hidden="true" /></a>
+            <a href="https://www.tiktok.com/@pof_collections" target="_blank" rel="noreferrer" aria-label="POF Collections on TikTok" title="TikTok"><FaTiktok aria-hidden="true" /></a>
+            <a href="https://whatsapp.com/channel/0029Vb5hZ4IDZ4Lh8gKgSS1y" target="_blank" rel="noreferrer" aria-label="POF Collections WhatsApp channel" title="WhatsApp"><FaWhatsapp aria-hidden="true" /></a>
           </div>
         </nav></details>
         <div className="store-footer-group"><h3>POF Collections</h3><p>Registered business name<br />BN 7512301 · Active<br />Registered 21 May 2024</p><p>Nationwide delivery across Nigeria. International delivery enquiries welcome.</p></div>
       </div>
       <section className="footer-payment-methods" aria-label="Secure payment options available at checkout">
-        <div className="footer-payment-copy"><strong>SECURE PAYMENTS</strong><span>Pay online in naira, powered by Paystack</span></div>
-        <div className="payment-methods-powered"><span>POWERED BY</span><b>Paystack</b></div>
-        <ul className="payment-method-logos" aria-label="Payment methods"><li>VISA</li><li>mastercard</li><li>Verve</li><li>Bank transfer</li></ul>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5 4.5 5.4v5.8c0 4.8 3.1 8.6 7.5 10.3 4.4-1.7 7.5-5.5 7.5-10.3V5.4L12 2.5Z" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round"/><path d="m9 12 2 2 4.5-4.5" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"/></svg>
+        <div className="footer-payment-copy"><strong>SECURE CHECKOUT</strong><span>Payments are processed securely by Paystack. Available payment options appear at checkout.</span></div>
       </section>
       <div className="store-footer-bottom"><span>© {new Date().getFullYear()} POF Collections</span><span>Little looks. Big joy.</span><span>Benin City, Nigeria</span></div>
     </footer>
