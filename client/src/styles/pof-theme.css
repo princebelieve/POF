@@ -645,6 +645,7 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
  .pof-home .home-carousel::after { background:linear-gradient(90deg,#102c2bc7 0%,#102c2b91 58%,#102c2b18 100%); }
  .pof-home .home-hero-copy { z-index:2; }
  .pof-home .home-hero-copy .pof-kicker,.pof-home .home-hero-copy .home-hero-brand,.pof-home .home-hero-copy h1,.pof-home .home-hero-copy h1 em,.pof-home .home-hero-copy .home-hero-description,.pof-home .home-hero-copy .pof-hero-secondary { color:#fff!important; text-shadow:none!important; }
+ .pof-home .home-carousel .home-hero-copy p.home-hero-description { color:#fff!important; text-shadow:none!important; }
  .pof-home .home-hero-copy h1 em { color:#f2bd96!important; }
  .pof-home .home-hero-copy .home-hero-description { max-width:350px; }
  .pof-home .home-hero-copy { position:absolute; top:48%; left:6%; width:88%; max-width:420px; margin:0; padding:0; transform:translateY(-50%); animation:none!important; }
