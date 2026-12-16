@@ -632,6 +632,7 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
 .pof-story-band { background:var(--pof-secondary); }
 .pof-home-founder-image { width:min(100%,300px); aspect-ratio:4/5; overflow:hidden; border:1px solid #a8e5dd; border-radius:150px 150px 12px 12px; }
 .pof-home-founder-image img { width:100%; height:100%; object-fit:cover; object-position:center 25%; }
+.pof-home-founder-note { display:-webkit-box; overflow:hidden; -webkit-box-orient:vertical; -webkit-line-clamp:2; }
 .store-footer-socials { display:flex; flex-wrap:wrap; gap:12px; padding:8px 0; }
 .store-footer-socials a { display:grid; place-items:center; width:42px; height:42px; border:1px solid #b8e5df; border-radius:50%; color:var(--pof-secondary,#028684); transition:background .2s,color .2s,transform .2s; }
 .store-footer-socials a:hover { transform:translateY(-2px); background:var(--pof-secondary,#028684); color:#fff; }
