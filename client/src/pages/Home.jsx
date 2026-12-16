@@ -71,8 +71,8 @@ function HeroCarousel({ products, categories }) {
       <div key={`${safeIndex}-copy`} className="pof-hero-copy home-hero-copy">
         <p className="pof-kicker"><Sparkles size={15} /> POF COLLECTIONS <span>·</span> BENIN CITY, NIGERIA</p>
         <p className="home-hero-brand">{slide.category ? `SHOP ${slide.category.toUpperCase()}` : 'STYLE FOR EVERY LITTLE ONE'}</p>
-        <h1>{['Quality & affordable kidswear', 'Easy shopping for growing kids', 'Delivery across Nigeria & worldwide'][safeIndex]}</h1>
-        <p className="home-hero-description">{['For boys and girls from babyhood through age 14.', 'Stylish everyday outfits and accessories at prices that feel good.', 'Shop with confidence wherever you are.'][safeIndex]}</p>
+        <h1>Little Styles.<br /><em>Big Smiles!</em></h1>
+        <p className="home-hero-description">{['Quality kidswear for boys and girls, from babyhood through age 14. Nationwide and international delivery.', 'Comfortable everyday outfits and special occasion styles, chosen for growing kids.', 'Accessories and playful looks for little ones and big kids alike. Shop online from anywhere.'][safeIndex]}</p>
         <div className="pof-hero-actions">
           <Link className="home-hero-artwork-cta" to={destination}>Shop this collection <ArrowRight size={18} /></Link>
           <Link className="pof-hero-secondary" to="/shop">Explore all styles</Link>
