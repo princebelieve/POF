@@ -64,7 +64,10 @@ function HeroCarousel({ products, categories }) {
   const destination = slide.category ? `/category/${encodeURIComponent(slide.category)}` : '/shop';
   return (
     <section className="home-carousel pof-hero" aria-label="Featured POF collections">
-      <img key={slide.image} className="pof-hero-campaign-image" src={slide.image} alt="" aria-hidden="true" />
+      <picture className="pof-hero-campaign-picture" key={slide.image}>
+        <source media="(max-width: 600px)" srcSet={slide.image.replace('.webp', '-mobile.webp')} />
+        <img className="pof-hero-campaign-image" src={slide.image} alt="" aria-hidden="true" />
+      </picture>
       <div key={`${safeIndex}-copy`} className="pof-hero-copy home-hero-copy">
         <p className="pof-kicker"><Sparkles size={15} /> POF COLLECTIONS <span>·</span> BENIN CITY, NIGERIA</p>
         <p className="home-hero-brand">{slide.category ? `SHOP ${slide.category.toUpperCase()}` : 'STYLE FOR EVERY LITTLE ONE'}</p>
