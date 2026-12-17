@@ -130,36 +130,10 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
 .pof-bottom-callout .pof-button { position: relative; overflow: hidden; border: 1px solid #e9c1a5; background: linear-gradient(112deg,#0b5b58 0%,#167d77 28%,#a9d2c5 48%,#f6b19b 63%,#19736e 82%,#0b4b4a 100%); background-size: 240% 100%; color: #fff; box-shadow: inset 0 1px #ffffff8c, inset 0 -2px #003f3b50, 0 9px 25px #174d4724; text-shadow: 0 1px 2px #174d47a3; transition: background-position .55s ease, transform .25s ease, box-shadow .25s ease; }
 .pof-bottom-callout .pof-button:hover { background-position: 100% 0; background-color: #0a5452; box-shadow: inset 0 1px #ffffffa8, 0 14px 30px #174d4730; }
 
-/* Editorial carousel and product edits restore the DES browsing rhythm in POF's palette. */
-.pof-home .home-carousel { position: relative; display: block; isolation: isolate; height: min(690px,calc(100vh - 82px)); min-height: 520px; margin: 14px clamp(10px,2vw,28px) 0; overflow: hidden; background: #174b49; color: #fff; }
-.pof-home .home-carousel::before { display: none; }
-.pof-home .home-hero-image { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; animation: home-campaign-drift 8s ease-out both; }
-.pof-home .home-hero-shade { position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg,#073f3edb 0%,#104b49b8 33%,#104b494a 61%,#072f3020 100%),linear-gradient(0deg,#053432a1 0%,transparent 44%); }
-.pof-home .home-hero-image-link { position: absolute; z-index: 0; inset: 0 0 0 48%; }
-.pof-home .home-hero-copy { position: absolute; z-index: 2; top: 48%; left: clamp(30px,8vw,128px); width: min(630px,60%); max-width: 630px; padding: 0; color: #fff; transform: translateY(-45%); animation: home-copy-in .55s ease both; }
-.pof-home .home-hero-copy .pof-kicker { margin: 0 0 18px; color: #d7f0e5; }
-.pof-home .home-hero-brand { margin: 0 0 16px; color: #ffc1a9; font-size: 10px; font-weight: 800; letter-spacing: .22em; }
-.pof-home .home-hero-copy h1 { max-width: 690px; margin: 0 0 22px; color: #fff; font-size: clamp(55px,7.8vw,104px); font-weight: 500; line-height: .98; letter-spacing: -.065em; text-transform: uppercase; }
-.pof-home .home-hero-copy h1 em { color: #ffc0a6; font-family: Georgia,serif; font-weight: 400; text-transform: none; }
-.pof-home .home-hero-description { max-width: 495px; margin: 0; color: #f2f2e9; font-size: clamp(14px,1.3vw,17px); line-height: 1.7; }
-.pof-home .home-hero-copy .pof-hero-actions { display: flex; align-items: center; gap: 22px; margin-top: 27px; }
+/* Shared carousel button and counter foundations; active hero layout is below. */
 .home-hero-artwork-cta { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 13px; min-width: 205px; min-height: 54px; padding: 10px 22px; overflow: hidden; border: 1px solid #ffe3c7; border-radius: 3px; background: linear-gradient(110deg,#0b5b58 0%,#238a80 25%,#b6d7c5 47%,#f8b49b 61%,#277b73 83%,#0b4b4a 100%); background-size: 240% 100%; color: #fff; font-size: 11px; font-weight: 800; letter-spacing: .12em; text-decoration: none; text-shadow: 0 1px 2px #174d47a3; box-shadow: inset 0 1px #ffffffb0,inset 0 -2px #003f3b50,0 8px 22px #001d1c40; transition: background-position .5s ease,transform .25s ease,box-shadow .25s ease; }
 .home-hero-artwork-cta:hover { background-position: 100% 0; transform: translateY(-2px); color: #fff; box-shadow: inset 0 1px #ffffffd1,0 12px 26px #001d1c55; }
-.pof-home .home-hero-secondary { color: #fff; text-decoration-color: #f6b19b; }
-.pof-home .home-hero-note { margin-top: 28px; color: #d4e8dc; }
-.pof-home .home-hero-note>span:first-child { border-color: #e9c0a3; background: linear-gradient(135deg,#11736e,#8bbfb0 50%,#ffb498); color: #fff; box-shadow: inset 0 1px #ffffffa8,0 5px 15px #001c1b3d; }
-.pof-home .home-hero-note b { color: #fff; }
-.pof-home .home-hero-scroll { z-index: 2; right: clamp(24px,4vw,60px); top: 45%; color: #fff; }
-.pof-home .home-hero-controls { z-index: 3; right: clamp(22px,4vw,62px); bottom: 25px; gap: 10px; }
-.pof-home .home-hero-dots { gap: 13px; margin-right: 12px; }
-.pof-home .home-hero-dots button { width: 9px; height: 9px; border: 1px solid #fff9; background: #ffffff52; }
-.pof-home .home-hero-dots button.active { width: 18px; height: 18px; border: 4px solid #ffd1b8; background: #176f6a; box-shadow: 0 0 0 2px #ffffff87; }
-.pof-home .home-hero-arrow { width: 45px; height: 45px; border-color: #d8e6d6; background: linear-gradient(135deg,#0d625e,#66a89b 48%,#e8b19a 68%,#146560); color: #fff; box-shadow: inset 0 1px #ffffff9c,0 5px 14px #001b1a40; }
-.pof-home .home-hero-arrow.next { border-color: #f9c2a8; background: linear-gradient(135deg,#af604f,#ef9a7d 46%,#f6d5b3 62%,#a65348); }
-.pof-home .home-hero-arrow:hover { background-position: 100% 0; color: #fff; transform: translateY(-2px); }
-.pof-carousel-count { position: absolute; z-index: 2; right: clamp(24px,4vw,62px); top: 26px; display: flex; align-items: center; gap: 9px; color: #ffffffcb; font-size: 10px; letter-spacing: .16em; }
-.pof-carousel-count b { color: #ffc1a8; font-size: 15px; }
-.pof-carousel-count i,.pof-promo-index i { width: 32px; height: 1px; background: linear-gradient(90deg,#f5bf9e,#fff); }
+.pof-promo-index i { width: 32px; height: 1px; background: linear-gradient(90deg,#f5bf9e,#fff); }
 .pof-promise-strip { box-shadow: 0 10px 25px #2462530d; }
 .pof-home-content { width: min(1500px,100%); padding-inline: clamp(18px,4vw,60px); }
 .pof-promo-pair { gap: 18px; margin: 38px 0 75px; }
@@ -213,12 +187,6 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
 .catalog-spotlight-card>b { color: #0d756e; font-size: 11px; }
 .catalog-spotlight-number { position: absolute; z-index: 1; top: 13px; left: 13px; display: grid; place-items: center; width: 24px; height: 24px; border: 1px solid #f4dec7; border-radius: 50%; background: linear-gradient(135deg,#0d655f,#7ab4a2 48%,#f5bb9d); color: #fff; font-size: 8px; box-shadow: inset 0 1px #ffffffad,0 3px 9px #173f3038; }
 @media (max-width: 899px) {
-  .pof-home .home-carousel { height: 550px; min-height: 0; margin: 9px 10px 0; }
-  .pof-home .home-hero-copy { left: 7%; width: 76%; }
-  .pof-home .home-hero-copy h1 { font-size: clamp(48px,8vw,75px); }
-  .pof-home .home-hero-scroll { right: 18px; top: auto; bottom: 119px; font-size: 8px; }
-  .pof-home .home-hero-controls { right: 15px; bottom: 14px; left: 15px; justify-content: flex-end; }
-  .pof-home .home-hero-dots { margin-right: auto; }
   .pof-promo-pair { gap: 12px; margin: 27px 0 55px; }
   .pof-product-promo { min-height: 244px; padding: 12px; }
   .pof-product-promo .pof-promo-frame { height: 218px; flex-basis: 42%; }
@@ -227,22 +195,6 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
   .pof-home .home-product-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
 }
 @media (max-width: 600px) {
-  .pof-home .home-carousel { height: 535px; margin: 7px 7px 0; }
-  .pof-home .home-hero-image { object-position: 61% 28%; }
-  .pof-home .home-hero-shade { background: linear-gradient(90deg,#073f3edb 0%,#104b49b5 42%,#104b4955 100%),linear-gradient(0deg,#053432c4 0%,transparent 70%); }
-  .pof-home .home-hero-copy { top: 48%; left: 24px; width: calc(100% - 55px); transform: translateY(-48%); }
-  .pof-home .home-hero-copy .pof-kicker { font-size: 8px; }
-  .pof-home .home-hero-brand { margin-bottom: 11px; font-size: 8px; }
-  .pof-home .home-hero-copy h1 { margin-bottom: 15px; font-size: clamp(43px,12vw,62px); }
-  .pof-home .home-hero-description { max-width: 335px; font-size: 12px; }
-  .pof-home .home-hero-copy .pof-hero-actions { gap: 14px; margin-top: 18px; }
-  .home-hero-artwork-cta { min-width: 0; min-height: 44px; padding: 8px 13px; font-size: 9px; }
-  .pof-home .home-hero-secondary { font-size: 10px; }
-  .pof-home .home-hero-note { display: none; }
-  .pof-home .home-hero-scroll { bottom: 96px; font-size: 7px; }
-  .pof-carousel-count { top: 14px; right: 14px; }
-  .pof-home .home-hero-arrow { width: 37px; height: 37px; }
-  .pof-home .home-hero-dots { gap: 9px; }
   .pof-promo-pair { grid-template-columns: 1fr; gap: 12px; margin: 24px 0 48px; }
   .pof-product-promo { min-height: 210px; }
   .pof-product-promo .pof-promo-frame { height: 184px; flex-basis: 40%; }
@@ -264,74 +216,10 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
   .catalog-spotlight-card img { height: 120px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .pof-home .home-hero-image,.pof-home .home-hero-copy,.pof-product-promo .home-promo-image { animation: none !important; }
+  .pof-home .home-hero-copy,.pof-product-promo .home-promo-image { animation: none !important; }
   .home-hero-artwork-cta,.pof-product-promo,.pof-product-promo .pof-promo-frame::after,.pof-home .home-product-grid .product-card { transition: none !important; }
 }
 
-/* Keep campaign copy and product photography in separate, readable panels. */
-.pof-home .home-carousel { display: grid; grid-template-columns: minmax(0,.92fr) minmax(0,1.08fr); grid-template-rows: minmax(0,1fr); align-items: stretch; height: min(660px,calc(100vh - 165px)); min-height: 560px; margin: 14px clamp(12px,2vw,30px) 0; background: linear-gradient(125deg,#164b49,#0d5d59); }
-.pof-home .home-carousel::before { display: none; }
-.pof-home .home-carousel>.home-hero-copy { position: relative; top: auto; left: auto; grid-area: 1 / 1 / 2 / 2 !important; align-self: center; width: auto; max-width: 720px; padding: clamp(34px,5vw,78px); opacity: 1; transform: none; animation: none; }
-.pof-home .home-hero-copy .pof-kicker { color: #f3e8d1; text-shadow: none; }
-.pof-home .home-hero-brand { color: #ffc0a6; font-size: 9px; letter-spacing: .12em; text-shadow: none; }
-.pof-home .home-hero-copy h1 { max-width: 670px; color: #fff; font-size: clamp(42px,4.8vw,70px); line-height: 1.02; letter-spacing: -.055em; text-shadow: none; }
-.pof-home .home-hero-copy h1 em { color: #ffbea4; }
-.pof-home .home-hero-description { max-width: 470px; color: #f3f4e9 !important; font-size: clamp(14px,1.15vw,16px); text-shadow: none; }
-.pof-home .home-hero-copy .pof-hero-actions { gap: 18px; margin-top: 25px; }
-.pof-home .home-hero-secondary { color: #fff; text-shadow: none; }
-.pof-home .home-hero-note { color: #d6e8db; }
-.pof-home .home-carousel>.home-hero-visual { position: relative !important; z-index: 1; grid-area: 1 / 2 / 2 / 3 !important; display: grid; min-width: 0; min-height: 100%; place-items: center; overflow: hidden; background: radial-gradient(ellipse at 72% 25%,#fff 0%,#f6f4e7 35%,transparent 74%),linear-gradient(135deg,#e6eee2,#f1e1d4 58%,#c8dfd1); }
-.pof-home .home-hero-visual::before { position: absolute; z-index: 2; inset: 13px; border: 1px solid #ffffffc9; content: ''; pointer-events: none; }
-.pof-home .home-hero-visual::after { position: absolute; z-index: 0; top: 10%; right: 8%; width: min(31vw,360px); aspect-ratio: 1; border: 1px solid #fff9; border-radius: 50%; box-shadow: 0 0 0 12px #ffffff2c,0 0 0 25px #ffffff17; content: ''; }
-.pof-home .home-hero-visual .home-hero-image { position: relative !important; z-index: 1; inset: auto !important; width: 100%; height: 100%; min-height: 0; padding: clamp(22px,4vw,58px) clamp(28px,4vw,60px) 76px; object-fit: contain; object-position: center; animation: pof-product-reveal .65s ease both; }
-.pof-home .pof-hero-photo-label { position: absolute; z-index: 3; top: 31px; left: 34px; display: flex; align-items: center; gap: 10px; color: #32766d; font-size: 9px; font-weight: 800; letter-spacing: .16em; }
-.pof-home .pof-hero-photo-label i,.pof-home .pof-hero-product-tag>i { width: 27px; height: 1px; background: linear-gradient(90deg,#22847a,#ef9b7c); }
-.pof-home .pof-hero-product-tag { position: absolute; z-index: 3; bottom: 36px; left: 34px; display: grid; gap: 4px; min-width: 190px; padding: 13px 16px; border: 1px solid #ffffffc4; background: linear-gradient(125deg,#fffc,#f4f6e9eF 60%,#f8dfd1ed); box-shadow: inset 0 1px #fff,0 8px 20px #345c4d18; }
-.pof-home .pof-hero-product-tag small { color: #428078; font-size: 8px; font-weight: 800; letter-spacing: .14em; }
-.pof-home .pof-hero-product-tag b { color: #174b49; font-size: 15px; font-weight: 700; }
-.pof-home .pof-hero-product-tag>i { width: auto; height: auto; background: none; color: #71847b; font-size: 10px; font-style: normal; }
-.pof-home .pof-hero-visual-count { position: absolute; z-index: 3; top: 27px; right: 34px; display: flex; align-items: center; gap: 9px; color: #657c72; font-size: 9px; letter-spacing: .13em; }
-.pof-home .pof-hero-visual-count:first-letter { color: #c7775d; }
-.pof-home .pof-hero-visual-count i { width: 29px; height: 1px; background: linear-gradient(90deg,#168178,#eca087); }
-.pof-home .home-hero-artwork-cta { border-color: #f2d2b7; background: linear-gradient(112deg,#dcebe2 0%,#fff 24%,#a8cec0 47%,#ffd1b7 63%,#eaf2e7 82%,#b6d5c5 100%); color: #124b49; text-shadow: none; box-shadow: inset 0 1px #ffffff, inset 0 -1px #9ab6a74d,0 7px 18px #001d1c30; }
-.pof-home .home-hero-artwork-cta:hover { color: #124b49; box-shadow: inset 0 1px #fff,0 11px 25px #001d1c3d; }
-.pof-home .home-hero-controls { right: 28px; bottom: 24px; }
-.pof-home .home-hero-scroll { z-index: 3; top: auto; right: 24px; bottom: 110px; color: #41766c; text-shadow: none; }
-.pof-home .home-hero-arrow { border: 1px solid #fff; background: linear-gradient(125deg,#dcebe2,#fff 32%,#9fc9ba 62%,#f4c9b1); color: #175a55; box-shadow: inset 0 1px #fff,0 6px 14px #44695431; }
-.pof-home .home-hero-arrow.next { border-color: #f6ddd0; background: linear-gradient(125deg,#f5ddd0,#fff2e8 35%,#f2ae92 66%,#d77c68); color: #653f36; }
-.pof-home .home-hero-arrow:hover { color: #104b47; }
-@keyframes pof-product-reveal { from { opacity: .65; transform: translateY(8px) scale(.99); } to { opacity: 1; transform: translateY(0) scale(1); } }
-@media (max-width: 899px) {
-  .pof-home .home-carousel { grid-template-columns: minmax(0,.98fr) minmax(0,1.02fr); height: 570px; min-height: 0; }
-  .pof-home .home-carousel>.home-hero-copy { padding: 35px 26px 72px; }
-  .pof-home .home-hero-copy h1 { font-size: clamp(40px,6vw,64px); }
-  .pof-home .home-hero-note { display: none; }
-  .pof-home .home-hero-visual .home-hero-image { padding: 58px 18px 82px; }
-  .pof-home .pof-hero-photo-label { top: 24px; left: 23px; font-size: 7px; }
-  .pof-home .pof-hero-product-tag { bottom: 30px; left: 23px; min-width: 155px; padding: 10px 12px; }
-  .pof-home .home-hero-scroll { display: none; }
-}
-@media (max-width: 600px) {
-  .pof-home .home-carousel { grid-template-columns: 1fr; grid-template-rows: minmax(300px,auto) 320px; height: auto; min-height: 0; margin: 8px 7px 0; }
-  .pof-home .home-carousel>.home-hero-copy { grid-area: 1 / 1 / 2 / 2 !important; padding: 31px 25px 26px; }
-  .pof-home .home-hero-copy .pof-kicker { margin-bottom: 14px; font-size: 8px; }
-  .pof-home .home-hero-brand { margin-bottom: 10px; font-size: 8px; }
-  .pof-home .home-hero-copy h1 { margin-bottom: 12px; font-size: clamp(39px,11vw,56px); }
-  .pof-home .home-hero-description { max-width: 400px; font-size: 12px; }
-  .pof-home .home-hero-copy .pof-hero-actions { gap: 14px; margin-top: 16px; }
-  .pof-home .home-hero-secondary { font-size: 10px; }
-  .pof-home .home-carousel>.home-hero-visual { grid-area: 2 / 1 / 3 / 2 !important; min-height: 320px; }
-  .pof-home .home-hero-visual .home-hero-image { padding: 45px 25px 76px; }
-  .pof-home .pof-hero-photo-label { top: 20px; left: 22px; }
-  .pof-home .pof-hero-product-tag { bottom: 22px; left: 22px; }
-  .pof-home .pof-hero-visual-count { top: 18px; right: 21px; }
-  .pof-home .home-hero-controls { right: 18px; bottom: 15px; left: 160px; gap: 7px; }
-  .pof-home .home-hero-dots { gap: 8px; margin-right: auto; }
-  .pof-home .home-hero-arrow { width: 35px; height: 35px; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .pof-home .home-hero-visual .home-hero-image { animation: none; }
-}
 .topbar { height: 98px; border-bottom: 1px solid #d6e3d9; background: linear-gradient(180deg,#fff 0%,#fdfcf6 78%,#f2e6dc 100%); box-shadow: 0 3px 15px #184c4310; }
 .topbar .logo { width: 220px; height: 92px; gap: 0; }
 .topbar .logo img { width: 55px; height: 55px; border-radius: 0; object-fit: contain; }
@@ -350,34 +238,6 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
 .pof-about-image img { max-height: 640px; object-fit: cover; object-position: center 30%; }
 @media (max-width: 1099px) { .about-head { display: none; } }
 
-/* DES-style wide campaign slides, using the POF campaign art supplied in assets. */
-.pof-home .home-carousel { position: relative; display: block; isolation: isolate; height: min(680px,calc(100vh - 160px)); min-height: 560px; margin: 14px clamp(12px,2vw,30px) 0; overflow: hidden; background: #f4eee4; }
-.pof-home .home-carousel::before { display: none; }
-.pof-home .pof-hero-campaign-image { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; animation: home-campaign-drift 12s ease-out both; }
-.pof-home .pof-hero-copy-panel { position: absolute; z-index: 1; inset: 0 auto 0 0; display: flex; align-items: center; width: min(62%,790px); padding: clamp(35px,5vw,78px); background: linear-gradient(100deg,#f8f3e9 0%,#f8f3e9f7 62%,#f8f3e9e8 78%,#f8f3e9a6 91%,#f8f3e900 100%); }
-.pof-home .home-carousel>.pof-hero-copy-panel>.home-hero-copy { position: relative; inset: auto; width: 100%; max-width: 650px; padding: 0; opacity: 1; transform: none; animation: none; color: #174b49; }
-.pof-home .home-hero-copy .pof-kicker { margin: 0 0 23px; color: #17756e; font-size: 10px; text-shadow: none; }
-.pof-home .home-hero-brand { margin: 0 0 16px; color: #b86b56; font-size: 10px; font-weight: 800; letter-spacing: .15em; text-shadow: none; }
-.pof-home .home-hero-copy h1 { max-width: 680px; margin: 0 0 19px; color: #164b4b; font-size: clamp(44px,5.6vw,78px); font-weight: 500; line-height: .99; letter-spacing: -.06em; text-shadow: none; text-transform: uppercase; }
-.pof-home .home-hero-copy h1 em { color: #df8068; }
-.pof-home .home-hero-description { max-width: 440px; margin: 0; color: #4c6761 !important; font-size: clamp(13px,1.05vw,15px); line-height: 1.75; text-shadow: none; }
-.pof-home .home-hero-copy .pof-hero-actions { display: flex; align-items: center; gap: 18px; margin-top: 24px; }
-.pof-home .home-carousel .home-hero-artwork-cta { position: relative; left: auto; bottom: auto; }
-.pof-home .home-hero-secondary { color: #17635e; text-shadow: none; }
-.pof-home .home-hero-note { margin-top: 24px; color: #637970; }
-.pof-home .home-hero-note b { color: #174b49; }
-.pof-home .home-hero-note>span:first-child { border-color: #c1d7c9; background: linear-gradient(135deg,#d8e9df,#fff 36%,#efb79a 69%,#8eb9a8); color: #16635e; box-shadow: inset 0 1px #fff,0 5px 13px #315d4b20; }
-.pof-home .home-hero-artwork-cta { border: 1px solid #e8c5a9; background: linear-gradient(110deg,#cfe2d6 0%,#fff 24%,#a8cec0 45%,#ffd0b6 63%,#e8f0e5 84%,#b3d1c0 100%); color: #124b49; text-shadow: none; box-shadow: inset 0 1px #fff,inset 0 -1px #9ab6a74d,0 7px 18px #315d4b20; }
-.pof-home .home-hero-artwork-cta:hover { color: #124b49; box-shadow: inset 0 1px #fff,0 11px 24px #315d4b2e; }
-.pof-carousel-count { position: absolute; z-index: 3; top: 25px; right: 27px; display: flex; align-items: center; gap: 9px; color: #506b63; font-size: 9px; letter-spacing: .14em; }
-.pof-carousel-count b { color: #bb6f58; font-size: 14px; }
-.pof-carousel-count i { width: 28px; height: 1px; background: linear-gradient(90deg,#188078,#e89173); }
-.pof-home .home-hero-controls { right: 27px; bottom: 23px; }
-.pof-home .home-hero-dots button { border: 1px solid #fff; background: #176e6859; box-shadow: 0 1px 5px #183f3340; }
-.pof-home .home-hero-dots button.active { border: 4px solid #f2b39a; background: #176e68; box-shadow: 0 0 0 2px #fff; }
-.pof-home .home-hero-arrow { border: 1px solid #c0d8c8; background: linear-gradient(125deg,#d9e9df,#fff 35%,#a4cdbb 65%,#f3c9b0); color: #175852; box-shadow: inset 0 1px #fff,0 6px 14px #315d4b24; }
-.pof-home .home-hero-arrow.next { border-color: #f0c8b2; background: linear-gradient(125deg,#f3ddd1,#fff2e8 35%,#eead90 66%,#d37c68); color: #653f36; }
-.pof-home .home-hero-scroll { z-index: 2; top: auto; right: 23px; bottom: 100px; color: #fff; text-shadow: 0 1px 4px #174b4980; }
 .pof-category-section .home-section-title { margin-bottom: 26px; }
 .pof-category-tiles { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 14px; }
 .pof-category-tiles>a { position: relative; display: block; aspect-ratio: 1.13; overflow: hidden; border: 1px solid #d5dfd4; background: #e8eee4; box-shadow: inset 0 1px #fff,0 8px 20px #1a51430f; }
@@ -388,27 +248,9 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
 .pof-category-tiles>a>span small { color: #e0eee3; font-size: 9px; font-weight: 500; letter-spacing: .06em; }
 .pof-category-tiles>a>svg { position: absolute; z-index: 1; right: 17px; bottom: 26px; color: #ffd0b7; }
 @media (max-width: 899px) {
-  .pof-home .home-carousel { height: 570px; min-height: 0; }
-  .pof-home .pof-hero-copy-panel { width: 66%; padding: 35px 26px 60px; }
-  .pof-home .home-hero-copy h1 { font-size: clamp(40px,6vw,64px); }
-  .pof-home .home-hero-note { display: none; }
   .pof-category-tiles { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
 @media (max-width: 600px) {
-  .pof-home .home-carousel { height: 620px; margin: 8px 7px 0; }
-  .pof-home .pof-hero-campaign-image { object-position: 73% center; }
-  .pof-home .pof-hero-copy-panel { inset: 0 0 auto; width: 100%; min-height: 390px; align-items: flex-start; padding: 28px 23px 55px; background: linear-gradient(180deg,#f8f3e9 0%,#f8f3e9f8 78%,#f8f3e9d9 92%,#f8f3e900 100%); }
-  .pof-home .home-hero-copy .pof-kicker { margin-bottom: 15px; font-size: 8px; }
-  .pof-home .home-hero-brand { margin-bottom: 10px; font-size: 8px; }
-  .pof-home .home-hero-copy h1 { margin-bottom: 12px; font-size: clamp(39px,10vw,56px); }
-  .pof-home .home-hero-description { max-width: 360px; font-size: 11px; }
-  .pof-home .home-hero-copy .pof-hero-actions { gap: 14px; margin-top: 15px; }
-  .pof-home .home-hero-secondary { font-size: 10px; }
-  .pof-home .home-hero-controls { right: 15px; bottom: 15px; left: auto; gap: 7px; }
-  .pof-home .home-hero-dots { gap: 8px; margin-right: 5px; }
-  .pof-home .home-hero-arrow { width: 35px; height: 35px; }
-  .pof-carousel-count { top: auto; right: 18px; bottom: 71px; }
-  .pof-home .home-hero-scroll { display: none; }
   .pof-category-tiles>a { aspect-ratio: .96; }
   .pof-category-tiles>a>span { right: 11px; bottom: 13px; left: 11px; font-size: 12px; }
   .pof-category-tiles>a>span small { font-size: 8px; }
@@ -514,8 +356,6 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
 
-/* On phones the campaign photo remains the full hero canvas, as in the DES reference. */
-.pof-home .home-carousel>.pof-hero-copy-panel { background: transparent !important; }
 @media (max-width: 600px) {
   .topbar { grid-template-columns: minmax(0,1fr) 140px minmax(0,1fr); padding: 0 8px; }
   .topbar .logo { width: 140px; }
@@ -525,26 +365,6 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
   .topbar .cart-head,.topbar .account-head,.topbar .search-open { flex: 0 0 34px; width: 34px; min-width: 34px; height: 38px; justify-content: center; padding: 2px; }
   .topbar .search-open svg { width: 23px; height: 23px; }
   .topbar .signup-head,.topbar .about-head { display: none; }
-  .pof-home .home-carousel { height: 480px; min-height: 0; margin: 7px 7px 0; }
-  .pof-home .home-carousel>.pof-hero-campaign-image { object-fit: cover; object-position: 58% center; }
-  .pof-home .home-carousel>.pof-hero-copy-panel { position: absolute; inset: 0; display: block; width: 100%; padding: 0; background: transparent !important; }
-  .pof-home .home-carousel>.pof-hero-copy-panel>.home-hero-copy { position: absolute; top: 45%; left: 7%; width: 84%; max-width: 580px; padding: 0; transform: translateY(-45%); }
-  .pof-home .home-hero-copy .pof-kicker { margin-bottom: 15px; color: #174b49 !important; font-size: 9px; text-shadow: 0 1px 2px #fff,0 0 10px #fff,0 0 18px #ffffffed; }
-  .pof-home .home-hero-copy .home-hero-brand { margin-bottom: 11px; color: #174b49 !important; font-size: 8px; line-height: 1.5; text-shadow: 0 1px 2px #fff,0 0 10px #fff,0 0 18px #ffffffed; }
-  .pof-home .home-hero-copy h1 { width: 100%; max-width: 580px; margin-bottom: 16px; color: #164b49; font-size: clamp(29px,9.1vw,48px); line-height: 1.02; text-shadow: 0 1px 2px #fff,0 0 10px #fff,0 0 18px #ffffffed; }
-  .pof-home .home-hero-copy h1 em { color: #c96450; text-shadow: 0 1px 2px #fff,0 0 10px #fff,0 0 18px #ffffffed; }
-  .pof-home .home-hero-copy .home-hero-description { max-width: 345px; margin-top: 18px; color: #214b46 !important; font-size: 14px; line-height: 1.65; text-shadow: 0 1px 2px #fff,0 0 10px #fff,0 0 18px #ffffffed; }
-  .pof-home .home-hero-copy .pof-hero-actions { align-items: flex-start; flex-direction: column; gap: 14px; margin-top: 20px; }
-  .pof-home .home-carousel .home-hero-artwork-cta { box-sizing: border-box; width: min(100%,350px); min-height: 52px; justify-content: space-between; padding: 4px 6px 4px 20px; border: 2px solid #174b49; border-radius: 40px; background: transparent; color: #174b49; font-size: 11px; text-shadow: 0 1px 2px #fff,0 0 10px #fff; box-shadow: 0 0 0 2px #ffffff99,0 2px 16px #fff9; }
-  .pof-home .home-carousel .home-hero-artwork-cta svg { width: 38px; height: 38px; padding: 10px; border-radius: 50%; background: #f3c6ae; color: #174b49; }
-  .pof-home .home-hero-copy .pof-hero-secondary { color: #174b49 !important; font-size: 12px; font-weight: 700; text-shadow: 0 1px 2px #fff,0 0 10px #fff,0 0 18px #ffffffed; }
-  .pof-home .pof-hero-note { display: none !important; }
-  .pof-home .home-hero-scroll { right: 18px; top: auto; bottom: 130px; display: flex; color: #174b49; font-size: 8px; text-shadow: 0 1px 2px #fff,0 0 10px #fff; }
-  .pof-home .pof-carousel-count { display: none; }
-  .pof-home .home-hero-controls { right: 18px; bottom: 18px; left: 18px; justify-content: flex-end; gap: 9px; }
-  .pof-home .home-hero-dots { gap: 12px; margin-right: auto; }
-  .pof-home .home-hero-arrow { width: 42px; height: 42px; border-color: #fff; background: #fff; color: #174b49; }
-  .pof-home .home-hero-arrow.next { border-color: #e3bd3e; background: #e3bd3e; color: #173b39; }
 }
 @media (max-width: 360px) {
   .topbar { grid-template-columns: minmax(0,1fr) 110px minmax(0,1fr); padding: 0 4px; }
@@ -577,15 +397,14 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
 .pof-home .home-hero-copy > *:nth-child(6) { animation-delay:.58s; }
 .pof-home .pof-hero-campaign-image { position:absolute; z-index:-1; inset:0; width:100%; height:100%; object-fit:cover; object-position:center; animation:home-campaign-drift 9s ease-out both; }
 .pof-home .home-hero-copy { position:absolute; z-index:2; top:8%; left:clamp(28px,6vw,100px); width:min(650px,49%); max-width:650px; padding:0; transform:none; animation:none!important; }
-.pof-home .home-hero-copy .pof-kicker { color:var(--pof-secondary)!important; }
-.pof-home .home-hero-brand { color:#fff!important; }
 .pof-home .home-hero-copy .pof-kicker,.pof-home .home-hero-copy .home-hero-brand,.pof-home .home-hero-copy h1,.pof-home .home-hero-copy .home-hero-description,.pof-home .home-hero-copy .pof-hero-secondary { color:#fff!important; text-shadow:none!important; }
 .pof-home .home-hero-copy h1 { color:#fff!important; font:500 clamp(42px,5vw,68px)/1.08 Manrope,'DM Sans',Arial,sans-serif; letter-spacing:-.045em; text-transform:none; }
-.pof-home .home-hero-copy h1 { text-shadow:none; }
 .pof-home .home-hero-copy h1 em { color:var(--pof-accent)!important; font-family:Georgia,serif; font-weight:400; }
-.pof-home .home-hero-description { color:#425e5b!important; }
 .pof-home .home-carousel .home-hero-artwork-cta { border:0!important; border-radius:999px; background:var(--pof-secondary)!important; color:#fff!important; box-shadow:0 8px 20px #02868430; }
 .pof-home .home-carousel .home-hero-artwork-cta:hover { background:#026e6c!important; color:#fff!important; }
+.pof-carousel-count { position:absolute; z-index:2; top:26px; right:clamp(24px,4vw,62px); display:flex; align-items:center; gap:9px; color:#ffffffcb; font-size:10px; letter-spacing:.16em; }
+.pof-carousel-count b { color:#ffc1a8; font-size:15px; }
+.pof-carousel-count i { width:32px; height:1px; background:linear-gradient(90deg,#f5bf9e,#fff); }
 .pof-home .home-hero-secondary { color:var(--pof-secondary)!important; }
 .pof-home .home-hero-note { color:#58716c; }
 .pof-home .home-hero-note b { color:var(--pof-ink); }
@@ -651,7 +470,6 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
 @keyframes pof-hero-stagger { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
 .pof-reveal { opacity:0; transform:translateY(24px); transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1); }
 .pof-reveal.is-visible { opacity:1; transform:translateY(0); }
-@keyframes pof-campaign-copy-in { from { opacity:0; transform:translateY(calc(-50% + 15px)); } to { opacity:1; transform:translateY(-50%); } }
 @media(max-width:899px) {
  .pof-home .home-carousel { height:570px; min-height:0; }
  .pof-home .home-hero-copy { top:7%; left:5%; width:54%; transform:none; }
@@ -666,25 +484,18 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
  .pof-home .home-carousel { display:block; position:relative; height:min(720px,calc(100svh - 73px)); min-height:560px; margin:0 7px; overflow:hidden; background:#f6e9dc; }
  .pof-home .pof-hero-campaign-picture { position:absolute; z-index:-1; inset:0; display:block; }
  .pof-home .pof-hero-campaign-image { position:absolute; inset:0; width:100%; height:100%; max-width:none; object-fit:cover; object-position:center; transform:none; }
- .pof-home .home-carousel::after { background:linear-gradient(0deg,#102c2be8 0%,#102c2b9c 34%,#102c2b00 70%); }
- .pof-home .home-hero-copy { z-index:2; }
- .pof-home .home-hero-copy .pof-kicker,.pof-home .home-hero-copy .home-hero-brand,.pof-home .home-hero-copy h1,.pof-home .home-hero-copy h1 em,.pof-home .home-hero-copy .home-hero-description,.pof-home .home-hero-copy .pof-hero-secondary { color:#fff!important; text-shadow:none!important; }
- .pof-home .home-carousel .home-hero-copy p.home-hero-description { color:#fff!important; text-shadow:none!important; }
- .pof-home .home-hero-copy h1 em { color:#f2bd96!important; }
- .pof-home .home-hero-copy .home-hero-description { max-width:350px; }
- .pof-home .home-hero-copy { position:absolute; top:auto; right:auto; bottom:58px; left:6%; width:88%; max-width:520px; margin:0; padding:0; transform:none; animation:none!important; }
- .pof-home .home-hero-copy .pof-kicker { margin-bottom:12px; font-size:8px; }
- .pof-home .home-hero-copy .pof-kicker,.pof-home .home-hero-copy .home-hero-brand,.pof-home .home-hero-copy h1,.pof-home .home-hero-copy .home-hero-description,.pof-home .home-hero-copy .pof-hero-secondary { text-shadow:0 1px 3px #fff9,0 0 10px #fff8; }
- .pof-home .home-hero-brand { margin-bottom:9px; font-size:8px; }
- .pof-home .home-hero-copy h1 { max-width:100%; margin:0 0 14px; font-size:clamp(31px,9vw,40px); line-height:1.02; letter-spacing:-.055em; }
- .pof-home .home-hero-copy .home-hero-brand { font-size:10px; letter-spacing:.16em; }
- .pof-home .home-hero-copy .home-hero-description { max-width:460px; margin:0; color:#fff!important; font:500 16px/1.55 Manrope,'DM Sans',Arial,sans-serif; }
- .pof-home .home-hero-copy h1 { text-shadow:none!important; }
- .pof-home .home-hero-copy .pof-hero-actions { align-items:flex-start; flex-direction:column; gap:13px; margin-top:18px; }
+ .pof-home .home-carousel::after { background:linear-gradient(0deg,#102c2bf2 0%,#102c2bb8 38%,#102c2b00 76%); }
+ .pof-home .home-hero-copy { position:absolute; z-index:2; top:auto; right:auto; bottom:52px; left:6%; display:flex; flex-direction:column; width:88%; max-width:520px; margin:0; padding:0; transform:none; animation:none; }
+ .pof-home .home-hero-copy .pof-kicker,.pof-home .home-hero-note { display:none; }
+ .pof-home .home-hero-copy .home-hero-brand { margin:0 0 7px; color:#fff; font-size:9px; letter-spacing:.16em; text-shadow:0 1px 4px #102c2b80; }
+ .pof-home .home-hero-copy h1 { max-width:100%; margin:0 0 8px; color:#fff; font-size:clamp(25px,7.5vw,32px); line-height:1.02; letter-spacing:-.055em; text-shadow:0 1px 4px #102c2b80; }
+ .pof-home .home-hero-copy h1 em { color:#f2bd96; }
+ .pof-home .home-hero-copy .home-hero-description { max-width:460px; margin:0; color:#fff; font:500 13px/1.4 Manrope,'DM Sans',Arial,sans-serif; text-shadow:0 1px 4px #102c2b80; }
+ .pof-home .home-hero-copy .pof-hero-actions { display:flex; align-items:center; flex-direction:row; flex-wrap:wrap; gap:12px; margin-top:12px; }
  .pof-home .home-carousel .home-hero-artwork-cta { width:auto; min-width:0; min-height:42px; gap:12px; padding:8px 13px 8px 17px; font-size:11px; }
- .pof-home .home-carousel .home-hero-artwork-cta,.pof-home .home-carousel .home-hero-artwork-cta:hover { box-shadow:none!important; }
+ .pof-home .home-carousel .home-hero-artwork-cta,.pof-home .home-carousel .home-hero-artwork-cta:hover { box-shadow:none; }
  .pof-home .home-carousel .home-hero-artwork-cta svg { width:24px; height:24px; padding:4px; }
- .pof-home .home-hero-note,.pof-home .home-hero-scroll { display:none; }
+ .pof-home .home-hero-scroll { display:none; }
  .pof-home .pof-carousel-count { top:14px; right:14px; color:#244b47; }
  .pof-home .home-hero-controls { right:12px; bottom:12px; }
  .pof-home .home-hero-arrow { width:36px; height:36px; }
@@ -701,7 +512,6 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
  .pof-home .home-editor-tabs button { min-height:36px; font-size:9px; }
  .pof-home .pof-story-band { grid-template-columns:1fr; }
 }
-@keyframes pof-mobile-copy-in { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
 @media(prefers-reduced-motion:reduce) {
  .pof-home .pof-hero-campaign-image { animation:none!important; }
  .pof-home .home-hero-copy { animation:none!important; }
