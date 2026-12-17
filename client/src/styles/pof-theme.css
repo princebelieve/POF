@@ -672,7 +672,7 @@ body { background: var(--site-body, #fbfaf5); color: var(--site-text, #173b3b); 
  .pof-home .home-carousel .home-hero-copy p.home-hero-description { color:#fff!important; text-shadow:none!important; }
  .pof-home .home-hero-copy h1 em { color:#f2bd96!important; }
  .pof-home .home-hero-copy .home-hero-description { max-width:350px; }
- .pof-home .home-hero-copy { position:absolute; top:auto; right:auto; bottom:20px; left:6%; width:88%; max-width:420px; margin:0; padding:0; transform:none; animation:none!important; }
+ .pof-home .home-hero-copy { position:absolute; top:auto; right:auto; bottom:20px; left:6%; width:88%; max-width:420px; margin:0; padding:0; transform:translateY(30%); animation:none!important; }
  .pof-home .home-hero-copy .pof-kicker { margin-bottom:12px; font-size:8px; }
  .pof-home .home-hero-copy .pof-kicker,.pof-home .home-hero-copy .home-hero-brand,.pof-home .home-hero-copy h1,.pof-home .home-hero-copy .home-hero-description,.pof-home .home-hero-copy .pof-hero-secondary { text-shadow:0 1px 3px #fff9,0 0 10px #fff8; }
  .pof-home .home-hero-brand { margin-bottom:9px; font-size:8px; }
