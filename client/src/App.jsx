@@ -78,7 +78,7 @@ function DefaultPageMetadata() {
       '/privacy': ['Privacy notice | POF Collections', 'How POF Collections handles personal information.'],
       '/returns-refunds': ['Returns and refunds | POF Collections', 'How to request a return, replacement, or refund from POF Collections.'],
       '/shipping': ['Shipping policy | POF Collections', 'Order processing, delivery estimates, tracking, and shipping information.'],
-      '/disclaimer': ['Disclaimer | POF Collections', 'Product sourcing, brand references, and retailer information.'],
+      '/disclaimer': ['Disclaimer | POF Collections', 'Product details, brand references, and business information.'],
     };
     const policy = policyPages[pathname];
     setPageMetadata({
