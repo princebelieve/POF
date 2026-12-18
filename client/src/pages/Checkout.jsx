@@ -74,8 +74,13 @@ export default function Checkout() {
       : Promise.resolve().then(() => { if (active) setAuthChecked(true); });
     const loadSettings = fetch(`${API}/api/settings`)
       .then(async (response) => {
-        if (!response.ok) throw new Error(`Shipping settings could not be loaded (server returned ${response.status}).`);
-        return response.json();
+        const contentType = response.headers.get('content-type') || '';
+        if (!contentType.includes('application/json')) {
+          throw new Error('Delivery options are temporarily unavailable. Please refresh the page or contact POF Collections.');
+        }
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.message || `Delivery options could not be loaded (${response.status}).`);
+        return data;
       })
       .then((data) => {
         if (!active) return;
@@ -159,7 +164,7 @@ export default function Checkout() {
     <main className="page checkout-page">
       <p className="kicker">SECURE CHECKOUT</p>
       <h1>Checkout</h1>
-      <p className="checkout-secure-note">Pay securely in naira with Paystack. Available payment options appear on the secure Paystack page.</p>
+      <p className="checkout-secure-note">Secure payment in naira via Paystack. Your card details are entered on Paystack.</p>
       <div className="checkout-layout">
         <section className="checkout-main" aria-label="Checkout and payment">
           <>
@@ -210,8 +215,9 @@ export default function Checkout() {
               {error && <p className="checkout-inline-error" role="alert">{error}</p>}
               <label className="checkout-whatsapp-optin">
                 <input type="checkbox" checked={whatsappOrderCopy} onChange={(event) => setWhatsappOrderCopy(event.target.checked)} />
-                <span>Send me a copy of my order confirmation on WhatsApp. This is optional and available when the store’s WhatsApp ordering service is configured.</span>
+                <span>Send my order confirmation to me on WhatsApp (optional)</span>
               </label>
+              <p className="checkout-policy-note">By placing your order, you agree to our <Link to="/terms">terms and conditions</Link>. See our <Link to="/privacy">privacy notice</Link>, <Link to="/shipping">shipping policy</Link> and <Link to="/returns-refunds">returns policy</Link>.</p>
               <button className="shop-now checkout-start" type="button" onClick={startPayment} disabled={busy || missingPrice || shippingLoading || Boolean(shippingError) || !selectedDestination || !selectedShippingMethod}>
                 {busy ? <><LoaderCircle className="button-spinner" size={18} /> OPENING PAYSTACK...</> : <><LockKeyhole size={17} /> PAY WITH PAYSTACK</>}
               </button>
@@ -222,8 +228,8 @@ export default function Checkout() {
           <h2>Your order</h2>
           {cart.map((row) => <div className="checkout-item" key={row.id}><span>{row.product?.name} × {row.qty}</span><b>{Number(row.product?.price) > 0 ? money(row.product.price * row.qty) : 'Price TBC'}</b></div>)}
           <div className="checkout-totals"><span>Subtotal</span><b>{money(subtotal)}</b><span>{selectedShippingMethod?.name || 'Delivery'}</span><b>{money(delivery)}</b><strong>Total</strong><strong>{money(subtotal + delivery)}</strong></div>
-          <p className="checkout-country-status"><strong>Delivery estimate:</strong> {selectedShippingMethod?.deliveryEstimate || 'Delivery timing will be confirmed with you before dispatch.'}</p>
-          <p className="checkout-country-status"><strong>Change-of-mind return postage:</strong> {selectedDestination?.zone.changeOfMindReturnCost || 'Contact us before ordering to confirm any applicable direct return cost. We will not charge a return cost that was not disclosed before purchase.'}</p>
+          <p className="checkout-country-status"><strong>Estimated delivery:</strong> {selectedShippingMethod?.deliveryEstimate || 'We will confirm delivery timing before dispatch.'}</p>
+          {selectedDestination?.zone.changeOfMindReturnCost && <p className="checkout-country-status"><strong>Return delivery cost:</strong> {selectedDestination.zone.changeOfMindReturnCost}</p>}
           <Link to="/cart">EDIT BASKET</Link>
         </aside>
       </div>

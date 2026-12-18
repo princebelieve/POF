@@ -117,6 +117,26 @@
 @media(max-width:760px){.checkout-page{padding-top:35px}.checkout-page>h1{margin-bottom:26px}.checkout-layout{grid-template-columns:1fr;gap:24px}.checkout-summary{position:static;grid-row:1;padding:19px}.checkout-main{grid-row:2}.checkout-summary h2{margin-bottom:12px}.checkout-embedded-section{padding:18px}.checkout-start{min-height:56px}}
 @media(max-width:420px){.checkout-disclosure summary{padding:15px 13px;font-size:13px}.checkout-signin-form{padding-right:13px;padding-left:13px}.checkout-coupon>p{padding-right:13px;padding-left:13px}.checkout-embedded-heading h2{font-size:20px}}
 
+/* Checkout fields use a consistent, readable form grid at every breakpoint. */
+.checkout-address-form{display:grid;grid-template-columns:1fr 1fr;gap:17px 20px;margin-top:28px}
+.checkout-address-form h2{grid-column:1/-1;margin:0 0 2px;font-size:26px;font-weight:500}
+.checkout-address-form>label,.checkout-address-row>label,.checkout-country{display:grid;min-width:0;gap:7px;color:#494348;font-size:14px;font-weight:500;line-height:1.4}
+.checkout-address-form>label:nth-of-type(1),.checkout-address-form>label:nth-of-type(2),.checkout-address-form>label:nth-of-type(3),.checkout-address-form>label:nth-of-type(4),.checkout-address-row{grid-column:1/-1}
+.checkout-address-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px 20px}
+.checkout-address-form input,.checkout-country select{box-sizing:border-box;width:100%;min-width:0;min-height:48px;padding:11px 13px;border:1px solid #c9d1cf;border-radius:4px;background:#fff;color:#193d3b;font-family:inherit;font-size:15px;font-weight:400;line-height:1.4;box-shadow:0 1px 2px #163f4010;transition:border-color .18s,box-shadow .18s}
+.checkout-address-form input:focus,.checkout-country select:focus{outline:none;border-color:#087f79;box-shadow:0 0 0 3px #087f7920}
+.checkout-address-form input::placeholder{color:#898f8d}
+.checkout-country{margin-top:18px}
+.checkout-country select{margin-top:1px;min-height:54px}
+.checkout-secure-note{text-align:left;margin:0 0 18px}
+.checkout-summary{border-color:#dce5e2;box-shadow:0 8px 28px #153d3b0a}
+.checkout-country-status{font-size:14px;line-height:1.65;color:#585f5d}
+.checkout-policy-note{margin:14px 0 0;color:#626b68;font-size:13px;line-height:1.65}
+.checkout-policy-note a{color:#087f79;text-decoration:underline;text-underline-offset:2px}
+.checkout-whatsapp-optin{font-size:14px}
+.checkout-shipping-methods{min-width:0}
+@media(max-width:760px){.checkout-address-form{grid-template-columns:1fr;gap:15px;margin-top:24px}.checkout-address-form h2,.checkout-address-form>label,.checkout-address-row,.checkout-address-form>label:nth-of-type(n){grid-column:1}.checkout-address-row{grid-template-columns:1fr;gap:15px}.checkout-country{margin-top:4px}.checkout-page{padding-top:28px;padding-bottom:100px}.checkout-page>h1{margin-bottom:14px}.checkout-summary{grid-row:1;padding:18px}.checkout-summary .checkout-country-status{margin:10px 0 0}}
+
 /* Home page campaign layout */
 .home-page{max-width:none;min-height:0;padding:0}
 .home-hero{position:relative;isolation:isolate;overflow:hidden;height:min(62vw,640px);min-height:480px;margin:0 20px;background:#171613;color:#fff}
